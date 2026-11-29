@@ -8,9 +8,8 @@ import { CASE_STUDY_SLUGS } from "../lib/projects";
  * moves on every build (new Date()) tells Google nothing, so it gets ignored.
  */
 const UPDATED = {
-  home: "2026-11-02",
-  about: "2026-10-06",
-  services: "2026-11-02",
+  home: "2026-11-29",
+  about: "2026-11-29",
   caseStudies: "2026-10-06",
 };
 
@@ -21,7 +20,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const routes = [
     { path: "",         priority: 1.0,  changeFrequency: "monthly" as const, updated: UPDATED.home },
     { path: "/o-meni",  priority: 0.95, changeFrequency: "monthly" as const, updated: UPDATED.about },
-    { path: "/usluge",  priority: 0.9,  changeFrequency: "monthly" as const, updated: UPDATED.services },
     ...CASE_STUDY_SLUGS.map((slug) => ({
       path: `/projekti/${slug}`,
       priority: 0.7,
@@ -37,9 +35,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency,
       priority,
       alternates: {
-        languages: Object.fromEntries(
-          locales.map((l) => [l, `${base}/${l}${path}`])
-        ),
+        // Same set the pages declare in <head>: each locale plus x-default on English.
+        languages: {
+          ...Object.fromEntries(locales.map((l) => [l, `${base}/${l}${path}`])),
+          "x-default": `${base}/en${path}`,
+        },
       },
     }))
   );

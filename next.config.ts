@@ -10,6 +10,13 @@ const nextConfig: NextConfig = {
     // 90 is used for the analytics screenshots, where small text must stay legible
     qualities: [75, 90],
   },
+  // The services page was removed; send its old URLs (indexed, linked) to the home page.
+  async redirects() {
+    return [
+      { source: "/:locale(bs|en)/usluge", destination: "/:locale", permanent: true },
+      { source: "/usluge", destination: "/", permanent: true },
+    ];
+  },
 };
 
 export default withNextIntl(nextConfig);

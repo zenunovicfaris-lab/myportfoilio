@@ -67,3 +67,7 @@ next-env.d.ts
 
 # Separate repo checked out here, not part of the site
 /awesome-claude-plugins/
+
+# Hallmark: local design tool and its screenshots, not part of the site
+/.hallmark/
+/.claude/skills/hallmark/

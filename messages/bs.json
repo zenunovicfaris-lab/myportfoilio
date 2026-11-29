@@ -1,20 +1,19 @@
 {
   "meta": {
-    "title": "SEO Usluge BiH | Faris Zenunović - SEO Specialist, Technical SEO & Web Development",
+    "title": "SEO usluge | Faris Zenunović, SEO i Meta Ads specijalista",
     "description": "SEO Specialist za organski rast biznisa. Tehnički SEO, optimizacija sadržaja i web development.",
-    "ogTitle": "Faris Zenunović - SEO Specialist | Technical SEO, Content & Web Development"
+    "ogTitle": "Faris Zenunović, SEO i Meta Ads specijalista"
   },
   "oMeni": {
     "breadcrumb": "O meni",
-    "eyebrow": "O meni",
     "h1": "Ko je Faris Zenunović?",
-    "lead": "Faris Zenunović je SEO specijalist iz Živinica, Bosna i Hercegovina, koji se od 2022. godine bavi tehničkom SEO optimizacijom, content strategijom i izradom web stranica. Suosnivač je digitalne agencije ZT Media, a radio je na SEO projektima za Finixio i ClickOut Media u kripto, fintech i igaming sektorima.",
-    "photoAlt": "Faris Zenunović, SEO specijalist iz Živinica, Bosna i Hercegovina",
+    "lead": "Faris Zenunović je SEO specijalist koji se od 2022. godine bavi tehničkom SEO optimizacijom, content strategijom i izradom web stranica. Suosnivač je digitalne agencije ZT Media, a radio je na SEO projektima za Finixio i ClickOut Media u kripto, fintech i igaming sektorima.",
+    "photoAlt": "Faris Zenunović, SEO specijalist",
     "quickFactsLabel": "Ukratko",
     "factRoleLabel": "Titula",
     "factRoleValue": "SEO Specialist",
     "factLocationLabel": "Lokacija",
-    "factLocationValue": "Živinice, Bosna i Hercegovina",
+    "factLocationValue": "Remote, klijenti širom svijeta",
     "factSinceLabel": "Aktivan od",
     "factSinceValue": "2022.",
     "factCompanyLabel": "Firma",
@@ -24,73 +23,66 @@
     "factLanguagesLabel": "Jezici",
     "factLanguagesValue": "Bosanski (maternji), engleski (profesionalna razina)",
     "bgHeading": "Pozadina i put",
-    "bgP1": "Put je počeo 2022. godine samoukom edukacijom - tehnički auditi, on-page optimizacija, istraživanje ključnih riječi i content strategija, primijenjeno na vlastitim test sajtovima. Iz tog perioda ostao je strukturiran radni tok za kompetitivnu analizu i SERP evaluaciju koji i danas stoji iza svakog projekta.",
-    "bgP2": "Od 2022. radi kao freelance SEO specijalist za lokalne i regionalne klijente, gradeći sajtove od nule u Next.js, Reactu i TypeScriptu, te u WordPressu za jednostavnije zahtjeve. Paralelno je vodio SEO za portfolio affiliate sajtova u kripto, fintech i reguliranom finansijskom sektoru preko Finixija, a zatim producirao i optimizirao long-form sadržaj za ClickOut Mediju u kripto i igaming nišama.",
-    "bgP3": "Godine 2026. suosnovao je ZT Mediju, web i SEO agenciju koja opslužuje lokalne i regionalne biznise u automobilskoj, proizvodnoj i maloprodajnoj industriji. Diplomirao je marketinške komunikacije na IPI Akademiji u Tuzli 2026. godine.",
+    "bgP1": "Put je počeo 2022. godine samoukom edukacijom: tehnički auditi, on-page optimizacija, istraživanje ključnih riječi i content strategija, primijenjeno na vlastitim test sajtovima. Iz tog perioda ostao je strukturiran radni tok za kompetitivnu analizu i SERP evaluaciju koji i danas stoji iza svakog projekta.",
+    "bgP2": "Od 2022. radi kao freelance SEO specijalist za klijente iz različitih industrija, gradeći sajtove od nule u Next.js, Reactu i TypeScriptu, te u WordPressu za jednostavnije zahtjeve. Paralelno je vodio SEO za portfolio affiliate sajtova u kripto, fintech i reguliranom finansijskom sektoru preko Finixija, a zatim producirao i optimizirao long-form sadržaj za ClickOut Mediju u kripto i igaming nišama.",
+    "bgP3": "Godine 2026. suosnovao je ZT Mediju, web i SEO agenciju koja radi s biznisima u automobilskoj, proizvodnoj i maloprodajnoj industriji. Diplomirao je marketinške komunikacije na IPI Akademiji 2026. godine.",
     "resultsHeading": "Rezultati",
-    "resultsIntro": "Nekoliko mjerljivih ishoda iz posljednjih godina:",
-    "result1": "eko-box.hr rangiran na prosječnu Google poziciju 2 - 2.340 klikova i 34.600 impresija, bez plaćenih linkova.",
+    "resultsIntro": "Nekoliko mjerljivih ishoda iz posljednjih godina.",
+    "result1": "eko-box.hr rangiran na prosječnu Google poziciju 2, uz 2.340 klikova i 34.600 impresija, bez plaćenih linkova.",
     "result2": "Auratherm, proizvođač vanjskih sauna: web sajt sa 490 organskih klikova za tri mjeseca, CTR od 14,9% i prosječnom pozicijom 6.",
-    "result3": "esports.net - doprinos tehničkom SEO-u i content restrukturiranju na sajtu sa preko 43.000 organskih ključnih riječi.",
-    "result4": "99bitcoins.com - SEO rad na sadržaju sajta sa domain authority scoreom 51 i preko 76.000 mjesečnih organskih posjeta.",
+    "result3": "esports.net: doprinos tehničkom SEO-u i content restrukturiranju na sajtu sa preko 43.000 organskih ključnih riječi.",
+    "result4": "99bitcoins.com: SEO rad na sadržaju sajta sa domain authority scoreom 51 i preko 76.000 mjesečnih organskih posjeta.",
     "expertiseHeading": "Područja rada",
     "eduHeading": "Obrazovanje",
-    "edu1": "Bachelor marketinških komunikacija - IPI Akademija Tuzla, diplomirao 2026.",
-    "edu2": "IT Gimnazija Živinice - srednja škola, 2019-2023.",
+    "edu1": "Bachelor marketinških komunikacija, IPI Akademija, diplomirao 2026.",
+    "edu2": "IT Gimnazija, srednja škola, 2019-2023.",
     "orgHeading": "ZT Media",
-    "orgP": "ZT Media je digitalna agencija za izradu web stranica i SEO, suosnovana 2026. godine, koja radi sa biznisima u Bosni i Hercegovini i regionu. Unutar agencije Faris Zenunović vodi SEO strategiju i kompletne izrade sajtova za klijente.",
+    "orgP": "ZT Media je digitalna agencija za izradu web stranica i SEO, suosnovana 2026. godine, koja radi s biznisima iz različitih industrija. Unutar agencije Faris Zenunović vodi SEO strategiju i kompletne izrade sajtova za klijente.",
     "orgLink": "Posjeti ZT Media",
     "contactHeading": "Kontakt",
-    "contactP": "Za saradnju, SEO analizu ili pitanja - najbrže preko emaila ili LinkedIna.",
+    "contactP": "Za saradnju, SEO analizu ili pitanja najbrže je javiti se emailom ili preko LinkedIna.",
     "contactCta": "Kontaktiraj Farisa",
-    "servicesCta": "Pogledaj SEO usluge"
+    "projectsCta": "Pogledaj projekte"
   },
   "sidebar": {
-    "role": "SEO & Meta Ads Specialist",
-    "available": "Dostupan za projekte",
-    "cta": "Kontaktiraj me",
     "nav": {
       "about": "O meni",
       "projects": "Portfolio",
       "resume": "CV",
       "contact": "Kontakt",
-      "services": "SEO usluge",
       "ads": "Meta Ads"
-    }
+    },
+    "menu": "Meni",
+    "skip": "Preskoči na sadržaj",
+    "home": "Faris Zenunović, početna",
+    "homeLink": "Početna",
+    "menuOpen": "Otvori meni",
+    "menuClose": "Zatvori meni",
+    "more": "Više"
   },
   "hero": {
-    "srOnly": "– SEO Specialist i Web Developer iz Bosne i Hercegovine",
-    "role": "SEO & Meta Ads Specialist · Technical SEO, Content & Web Development",
-    "description": "Pomažem biznisima da rastu kroz pretragu i društvene mreže: tehnički SEO, sadržaj, brzi sajtovi i Meta Ads kampanje, od lokalnih BiH brendova do međunarodnih portala.",
-    "location": "Bosna i Hercegovina",
+    "srOnly": ", SEO Specialist i Web Developer",
+    "description": "Pomažem biznisima da rastu kroz pretragu i društvene mreže: tehnički SEO, sadržaj, brzi sajtovi i Meta Ads kampanje, za brendove i portale širom svijeta.",
+    "location": "Klijenti širom svijeta",
     "aboutLink": "Ko je Faris Zenunović?",
-    "ctaPortfolio": "Pogledaj Portfolio",
+    "ctaPortfolio": "Pogledaj portfolio",
     "ctaContact": "Kontaktiraj me",
     "available": "Dostupan za projekte",
     "platformsLabel": "Platforme s kojima sam radio",
-    "rotatingWords": [
-      "SEO Strateg",
-      "Meta Ads",
-      "Tehničar za SEO",
-      "Growth Partner",
-      "Content Optimizator",
-      "Link Builder",
-      "Lokalni SEO Ekspert"
-    ],
-    "ctaServices": "SEO usluge BiH"
+    "lead": "SEO, sadržaj i Meta Ads za brendove i portale širom svijeta.",
+    "roleLine": "SEO i Meta Ads specijalista",
+    "deskAlt": "Faris Zenunović za računarom",
+    "penHint": "Klikni i oboji",
+    "penActive": "Povuci po slici",
+    "penReset": "Vrati sliku"
   },
   "portfolio": {
-    "label": "Portfolio",
-    "heading": "Odabrani Projekti",
-    "description": "Odabir SEO kampanja, web projekata i digitalnih strategija na kojima sam radio.",
-    "viewDetails": "Pogledaj Detalje",
-    "live": "Live",
-    "showMore": "Prikaži još {count}",
-    "showLess": "Prikaži manje",
+    "heading": "Odabrani projekti",
+    "viewDetails": "Pogledaj detalje",
     "projects": [
       {
         "title": "Sajt za auto salon i lokalni SEO – S-Line",
-        "description": "Sajt i lokalni SEO za S-Line, auto salon iz Živinica koji uvozi provjerena polovna vozila. 965 organskih klikova uz prosječnu poziciju 7 u zadnja tri mjeseca.",
+        "description": "Sajt i lokalni SEO za S-Line, auto salon koji uvozi provjerena polovna vozila. 965 organskih klikova uz prosječnu poziciju 7 u zadnja tri mjeseca.",
         "tags": [
           "Izrada sajta",
           "Lokalni SEO",
@@ -117,8 +109,8 @@
         ]
       },
       {
-        "title": "BH fudbalski portal – Fudbal365",
-        "description": "Portal o reprezentaciji BiH, BH fudbalu, transferima i Ligi prvaka, sa profilima igrača i vodičima. 59K impresija uz prosječnu poziciju 9,5 za tri mjeseca.",
+        "title": "Fudbalski portal – Fudbal365",
+        "description": "Portal o reprezentaciji, domaćem fudbalu, transferima i Ligi prvaka, sa profilima igrača i vodičima. 59K impresija uz prosječnu poziciju 9,5 za tri mjeseca.",
         "tags": [
           "Content SEO",
           "News SEO",
@@ -127,7 +119,7 @@
       },
       {
         "title": "Sajt i SEO za proizvođača – Alu Line Systems",
-        "description": "Sajt i SEO za proizvođača aluminijskih ograda, kapija i roletni iz Srebrenika koji radi u BiH, Hrvatskoj, Sloveniji i Austriji. 4,6K impresija i 230 klikova od pokretanja u julu 2026.",
+        "description": "Sajt i SEO za proizvođača aluminijskih ograda, kapija i roletni koji radi na više evropskih tržišta. 4,6K impresija i 230 klikova od pokretanja u julu 2026.",
         "tags": [
           "Izrada sajta",
           "Lokalni SEO",
@@ -155,7 +147,7 @@
       },
       {
         "title": "Startup SEO – kakolako.org",
-        "description": "Izrađene SEO landing stranice i optimizirana struktura sajta za poboljšanje rangiranja i organskog prometa na lokalnom tržištu.",
+        "description": "Izrađene SEO landing stranice i optimizirana struktura sajta za poboljšanje rangiranja i organskog prometa.",
         "tags": [
           "SEO",
           "Google Search Console",
@@ -164,27 +156,23 @@
       }
     ],
     "caseStudy": "Detalji projekta",
-    "visitSite": "Posjeti sajt"
+    "visitSite": "Posjeti sajt",
+    "prev": "Prethodni projekat",
+    "next": "Sljedeći projekat",
+    "count": "{count} projekata"
   },
   "experience": {
-    "label": "Iskustvo",
-    "heading": "Vještine & Iskustvo",
+    "heading": "Vještine i iskustvo",
     "description": "Pregled mojih ključnih vještina, tehnologija s kojima radim, alata koje koristim i mog profesionalnog puta.",
-    "technologiesLabel": "Tehnologije & Alati",
-    "journeyLabel": "Moj profesionalni put",
-    "showLess": "Prikaži manje",
-    "showMore": "Prikaži još {count}",
+    "technologiesLabel": "Tehnologije i alati",
     "current": "Trenutno",
-    "trafficProofLabel": "Dokaz Rasta Prometa",
-    "liveData": "✦ Živi Podaci",
-    "hoverZoom": "Hover za zoom",
     "timeline": [
       {
         "period": "2022",
         "role": "Osnove SEO-a",
         "company": "Samouka edukacija",
         "bullets": [
-          "Duboko učenje SEO disciplina - tehnički audit, on-page optimizacija, istraživanje ključnih riječi i content strategija.",
+          "Duboko učenje SEO disciplina: tehnički audit, on-page optimizacija, istraživanje ključnih riječi i content strategija.",
           "Primjena znanja kroz vlastite test sajtove, izučavanje faktora organskog rangiranja i ponašanja algoritama.",
           "Izgradnja strukturiranog radnog toka za kompetitivnu analizu i SERP evaluaciju koji je postao temelj svakog budućeg projekta."
         ]
@@ -194,11 +182,11 @@
         "role": "Freelance SEO Specialist",
         "company": "Individualni klijenti",
         "bullets": [
-          "Planiranje i isporuka SEO i web projekata od početka do kraja za lokalne i regionalne klijente; izrada sajtova od nule u Next.js, React i TypeScript, te WordPress za lakše zahtjeve.",
+          "Planiranje i isporuka SEO i web projekata od početka do kraja za klijente iz različitih industrija; izrada sajtova od nule u Next.js, React i TypeScript, te WordPress za lakše zahtjeve.",
           "Rangiran eko-box.hr na prosječnu Google poziciju 2 (2.340 klikova, 34.600 impresija) bez plaćenih linkova, te web sajt i SEO za Auratherm, proizvođača vanjskih sauna (490 organskih klikova za tri mjeseca, 14,9% CTR, prosječna pozicija 6).",
-          "Razvoj i optimizacija SEO landing stranica za kakolako.org, poboljšanje pokrivenosti ključnih riječi i CTR-a na lokalnom BiH tržištu."
+          "Razvoj i optimizacija SEO landing stranica za kakolako.org, poboljšanje pokrivenosti ključnih riječi i CTR-a."
         ],
-        "caption": "Google Search Console - kakolako.org: Rast organskih klikova nakon on-page SEO i content optimizacije."
+        "caption": "Google Search Console, kakolako.org: rast organskih klikova nakon on-page SEO i content optimizacije."
       },
       {
         "period": "2022 – 2024",
@@ -206,7 +194,7 @@
         "company": "Finixio",
         "bullets": [
           "Upravljanje SEO-om za portfolio affiliate sajtova u kripto, fintech i reguliranom finansijskom sektoru.",
-          "Identifikacija i targetiranje high-intent finansijskih ključnih riječi - kartice, plaćanja, investicije i kripto berze - koristeći Ahrefs i SEMrush.",
+          "Identifikacija i targetiranje high-intent finansijskih ključnih riječi (kartice, plaćanja, investicije i kripto berze) koristeći Ahrefs i SEMrush.",
           "Izvršavanje content gap analize i benchmarkinga konkurencije za osvajanje podcijenjene potražnje u kompetitivnim tržištima.",
           "Saradnja s editorial i dev timovima na tehničkim SEO poboljšanjima, unapređenje crawlability i indexacije."
         ]
@@ -216,7 +204,7 @@
         "role": "SEO Content Specialist",
         "company": "ClickOut Media",
         "bullets": [
-          "Produkcija i optimizacija long-form SEO sadržaja - vodiči, recenzije i topical hubovi - u kripto i igaming nišama, objavljeno u WordPressu uz optimizaciju metapodataka i interno linkovanje.",
+          "Produkcija i optimizacija long-form SEO sadržaja (vodiči, recenzije i topical hubovi) u kripto i igaming nišama, objavljeno u WordPressu uz optimizaciju metapodataka i interno linkovanje.",
           "Podrška organskim performansama na esports.net kroz content restrukturiranje i tehnički SEO, te QA na živim stranicama uz popravak pokvarenih linkova i redirekcija radi zdravlja crawla.",
           "Korištenje Ahrefs i SEMrush za analizu ključnih riječi i namjere pretrage na međunarodnim i azijskim tržištima.",
           "Uloga je završena u februaru 2026. nakon restrukturiranja kompanije."
@@ -227,28 +215,26 @@
         "role": "Co-Founder, SEO & Web Developer",
         "company": "ZT Media",
         "bullets": [
-          "Suosnivač web i SEO agencije koja opslužuje lokalne i regionalne biznise.",
+          "Suosnivač web i SEO agencije koja radi s biznisima iz različitih industrija.",
           "Vodim SEO strategiju i kompletne izrade sajtova za klijente agencije u automobilskoj, proizvodnoj i maloprodajnoj industriji.",
-          "Vodim Meta Ads (Facebook i Instagram) kampanje za lokalne firme iz oblasti ograda, epoxy podova i veleprodaje; najbolja kreativa za Epoxy 387 donijela je 343 razgovora po 0,11 €."
+          "Vodim Meta Ads (Facebook i Instagram) kampanje za firme iz oblasti ograda, epoxy podova i veleprodaje; najbolja kreativa za Epoxy 387 donijela je 343 razgovora po 0,11 €."
         ],
-        "caption": "Google Search Console - s-line-doo.com: 965 klikova i 10,8K impresija u zadnja tri mjeseca, prosječna pozicija 7."
+        "caption": "Google Search Console, s-line-doo.com: 965 klikova i 10,8K impresija u zadnja tri mjeseca, prosječna pozicija 7."
       }
     ]
   },
   "education": {
-    "label": "Edukacija & Jezici",
-    "heading": "Edukacija & Jezici",
-    "description": "Moje akademsko obrazovanje i jezici na kojima radim.",
+    "heading": "Edukacija i jezici",
     "educationLabel": "Edukacija",
     "languagesLabel": "Jezici",
     "items": [
       {
         "degree": "Bachelor marketinških komunikacija",
-        "institution": "IPI Akademija Tuzla (Internacionalna poslovno-informaciona akademija)",
+        "institution": "IPI Akademija (Internacionalna poslovno-informaciona akademija)",
         "period": "Diplomirao 2026."
       },
       {
-        "degree": "IT Gimnazija Živinice",
+        "degree": "IT Gimnazija",
         "institution": "Srednja škola",
         "period": "2019 – 2023"
       }
@@ -264,19 +250,12 @@
       }
     ]
   },
-  "skills": {
-    "label": "Alati",
-    "heading": "Vještine & Iskustvo",
-    "description": "Alati i discipline koje koristim svakodnevno - od strategije i istraživanja do koda i automatizacije."
-  },
   "contact": {
-    "label": "Kontakt",
-    "heading": "Hajmo Raditi Zajedno",
-    "description": "Imate projekat? Kontaktirajte me - volio bih razgovarati o tome kako možemo povećati vaš organski promet.",
+    "heading": "Hajmo raditi zajedno",
+    "description": "Imate projekat? Kontaktirajte me, volio bih razgovarati o tome kako možemo povećati vaš organski promet.",
     "phone": "Telefon",
     "email": "Email",
     "linkedin": "LinkedIn",
-    "github": "GitHub",
     "whatsapp": "WhatsApp",
     "auditHeading": "Zatražite besplatnu SEO analizu",
     "auditDesc": "Pošaljite adresu sajta i par riječi o tome šta želite postići. Pogledaću sajt i odgovoriti vam na email.",
@@ -288,10 +267,9 @@
     "formSubject": "Zahtjev za besplatnu SEO analizu",
     "formEmail": "Email",
     "formSubmit": "Pošalji upit",
-    "formSending": "Šaljem...",
+    "formSending": "Šaljem…",
     "formError": "Poruka nije poslana. Pokušajte ponovo ili mi pišite direktno na",
     "success": {
-      "eyebrow": "Upit primljen",
       "title": "Hvala, {name}!",
       "text": "Vaš zahtjev za besplatnu SEO analizu je upravo stigao u moj inbox. Evo šta slijedi.",
       "nextTitle": "Šta slijedi",
@@ -304,170 +282,13 @@
       "ctaProjects": "Pogledaj projekte",
       "ctaWhatsApp": "Hitno? WhatsApp",
       "again": "Pošalji novi upit"
-    }
-  },
-  "usluge": {
-    "eyebrow": "SEO Stručnjak · Bosna i Hercegovina",
-    "heroTitle1": "SEO Usluge",
-    "heroTitleItalic": "koje donose",
-    "heroTitle2": "rezultate.",
-    "heroDesc": "Profesionalna SEO optimizacija za biznise u BiH i regiji. Organski saobraćaj, top pozicije na Googleu i mjerljiv rast - bez prečica, samo white-hat SEO.",
-    "ctaPackages": "Pogledaj pakete",
-    "ctaAudit": "Besplatni audit",
-    "stat1Value": "3x",
-    "stat1Label": "Prosječan rast organskog saobraćaja",
-    "stat2Value": "50+",
-    "stat2Label": "Sajtova izgrađenih od nule",
-    "stat3Value": "Top 3",
-    "stat3Label": "Pozicije za targetirane ključne riječi",
-    "stat4Value": "6mj",
-    "stat4Label": "Do vidljivih rezultata",
-    "whyTag": "Zašto ja",
-    "whyTitle": "SEO stručnjak, ne agencija",
-    "whyDesc": "Radim samostalno od 2022. na tehničkom SEO-u, sadržaju i web developmentu. Radio sam sa platformama poput esports.net (43K keywords) i 99Bitcoins (DA 51), te rangirao lokalne klijente poput eko-box.hr na prosječnu Google poziciju 2. Direktna komunikacija, bez agencijskih posrednika, bez dugih ugovora.",
-    "whyDiff1": "Direktna komunikacija - uvijek razgovarate sa mnom, ne sa account managerom",
-    "whyDiff2": "Transparentno izvještavanje - vidite tačno šta je urađeno i koji su rezultati",
-    "whyDiff3": "Bez dugih ugovora - fleksibilna saradnja bazirana na povjerenju i rezultatima",
-    "servicesTag": "Šta nudim",
-    "servicesTitle": "SEO i Meta Ads usluge",
-    "servicesDesc": "Od tehničkih temelja i link buildinga do plaćenih kampanja na Facebooku i Instagramu, svaki segment pokriven je metodičnim, data-driven pristupom.",
-    "svc1Title": "Tehnički SEO",
-    "svc1Desc": "Fundamenti koji određuju koliko Google može da pročita i indeksira vaš website. Bez tehničke osnove, ostale SEO taktike ne mogu funkcionisati.",
-    "svc1_1": "Core Web Vitals optimizacija (LCP, INP, CLS)",
-    "svc1_2": "Site speed i performance audit",
-    "svc1_3": "Crawl budget optimizacija",
-    "svc1_4": "Schema markup implementacija",
-    "svc1_5": "Canonicalizacija i duplicate content",
-    "svc1_6": "Mobile-first indeksiranje",
-    "svc1_7": "HTTPS, robots.txt, XML sitemap",
-    "svc2Title": "On-Page SEO & Sadržaj",
-    "svc2Desc": "Optimizacija svakog elementa na stranici kako bi Google tačno razumio o čemu se radi i kome to treba.",
-    "svc2_1": "Keyword research i competitor analiza",
-    "svc2_2": "Optimizacija naslova, meta opisa i H tagova",
-    "svc2_3": "SEO copywriting i blog postovi",
-    "svc2_4": "Interna link arhitektura",
-    "svc2_5": "Image alt text i kompresija",
-    "svc2_6": "E-E-A-T signali i autoritet sadržaja",
-    "svc2_7": "Content gap analiza",
-    "svc3Title": "Link Building & Off-Page SEO",
-    "svc3Desc": "Izgradnja autoriteta vašeg domena kroz kvalitetne povratne linkove. White-hat link building koji donosi dugoročne rezultate.",
-    "svc3_1": "Guest posting na relevantnim sajtovima",
-    "svc3_2": "Digital PR i brand mentions",
-    "svc3_3": "Kompetitor backlink analiza",
-    "svc3_4": "Lokalni citati i direktoriji",
-    "svc3_5": "Broken link building",
-    "svc3_6": "Disavow toksičnih linkova",
-    "svc4Title": "Lokalni SEO",
-    "svc4Desc": "Dominantna vidljivost u lokalnim rezultatima i Google Maps pretragama za biznise koji ciljaju kupce u određenom gradu ili regiji.",
-    "svc4_1": "Google Business Profile optimizacija",
-    "svc4_2": "NAP konzistentnost (Ime, Adresa, Telefon)",
-    "svc4_3": "Lokalni keyword targeting",
-    "svc4_4": "Review strategija",
-    "svc4_5": "Lokalni citati i mape direktoriji",
-    "svc4_6": "Geo-ciljani landing pageovi",
-    "resultsTag": "Dokazani rezultati",
-    "resultsTitle": "Realni projekti, mjerljivi rezultati",
-    "resultsDesc": "Svaki broj dolazi iz stvarnih kampanja - ne procjena.",
-    "result1Title": "S-Line",
-    "result1Metric": "965 klikova · prosj. pozicija 7",
-    "result1Desc": "Sajt i lokalni SEO za auto salon iz Živinica - 10,8K impresija za tri mjeseca.",
-    "result2Title": "Auratherm",
-    "result2Metric": "14,9% CTR · prosj. pozicija 6",
-    "result2Desc": "Web sajt u Next.js-u za proizvođača vanjskih sauna i hot tub kada, 490 organskih klikova za tri mjeseca.",
-    "result3Title": "Soccer365",
-    "result3Metric": "100K impresija za 3 mjeseca",
-    "result3Desc": "Fudbalski portal na engleskom, izgrađen skoro od nule kroz vodiče, taktiku i rang liste.",
-    "result4Title": "eko-box.hr",
-    "result4Metric": "Prosj. pozicija 2 · 2.340 klikova",
-    "result4Desc": "Rangiran na prosječnu Google poziciju 2 (34.600 impresija) za klijenta iz Hrvatske bez plaćenih linkova.",
-    "resultsCta": "Pogledaj sve projekte",
-    "processTag": "Kako radim",
-    "processTitle": "SEO proces od audita do rezultata",
-    "process1Step": "01",
-    "process1Title": "Besplatni SEO Audit",
-    "process1Desc": "Analiziram vaš website, konkurenciju i tržišni potencijal. Dobijate detaljan izvještaj sa prioritizovanim preporukama - bez obaveze.",
-    "process2Step": "02",
-    "process2Title": "SEO Strategija",
-    "process2Desc": "Na osnovu audita razvijamo prilagođenu strategiju sa jasnim ciljevima, targetiranim ključnim riječima i vremenskim okvirom.",
-    "process3Step": "03",
-    "process3Title": "Implementacija",
-    "process3Desc": "Tehnički SEO, optimizacija sadržaja i izgradnja linkova - sistematično, po prioritetu, bez prečica.",
-    "process4Step": "04",
-    "process4Title": "Mjerenje & Izvještaj",
-    "process4Desc": "Redovni izvještaji o pozicijama, saobraćaju i konverzijama. Strategija se prilagođava na osnovu podataka.",
-    "packagesTag": "Cjenovnik",
-    "packagesTitle": "SEO paketi prilagođeni vašem biznisu",
-    "packagesDesc": "Transparentne cijene bez skrivenih troškova. Svaki paket uključuje redovne izvještaje i direktnu komunikaciju.",
-    "pkg1Name": "SEO Starter",
-    "pkg1Desc": "Za biznise koji tek počinju sa SEO optimizacijom.",
-    "pkg1Price": "299",
-    "pkg1Currency": "KM",
-    "pkg1Period": "/mj",
-    "pkg1_1": "Kompletan SEO audit websitea",
-    "pkg1_2": "Keyword research (do 20 ključnih riječi)",
-    "pkg1_3": "On-page optimizacija (do 5 stranica)",
-    "pkg1_4": "Google Search Console & Analytics setup",
-    "pkg1_5": "Mjesečni izvještaj o napretku",
-    "pkg1_6": "Preporuke za tehničke popravke",
-    "pkg1Cta": "Počni sa Starter",
-    "pkg2Name": "SEO Pro",
-    "pkg2Desc": "Za biznise koji ozbiljno ulažu u organski rast.",
-    "pkg2Price": "699",
-    "pkg2Currency": "KM",
-    "pkg2Period": "/mj",
-    "pkg2Badge": "Najpopularniji",
-    "pkg2_1": "Sve iz Starter paketa",
-    "pkg2_2": "Keyword research (neograničen)",
-    "pkg2_3": "On-page optimizacija (do 15 stranica/mj)",
-    "pkg2_4": "2 SEO blog posta mjesečno",
-    "pkg2_5": "Link building (5-8 kvalitetnih linkova/mj)",
-    "pkg2_6": "Tehnički SEO popravci",
-    "pkg2_7": "Bi-weekly video report call",
-    "pkg2_8": "Direktan pristup via WhatsApp/Email",
-    "pkg2Cta": "Počni sa Pro",
-    "packagesNote": "Trebate prilagođeni paket?",
-    "packagesNoteLink": "Napišite mi za custom ponudu",
-    "faqTag": "FAQ",
-    "faqTitle": "Često postavljana pitanja o SEO uslugama",
-    "faq1Q": "Koliko dugo traje SEO da pokaže rezultate?",
-    "faq1A": "Prvih vidljivih rezultata možete očekivati za 3-6 mjeseci. Lokalni SEO često daje brže rezultate - ponekad već za 4-8 sedmica. SEO je dugoročna investicija: za razliku od plaćenih reklama, organske pozicije ostaju i nakon što prestanete plaćati.",
-    "faq2Q": "Šta su SEO usluge i zašto su važne?",
-    "faq2A": "SEO usluge su skup strategija kojima se poboljšava vidljivost vašeg websitea u Googleovim organskim rezultatima. Važne su jer 75% korisnika nikad ne pređe prvu stranicu pretrage, a organski saobraćaj donosi stabilne, dugoročne posjete bez stalnih troškova oglašavanja.",
-    "faq3Q": "Kako se SEO razlikuje od plaćenih reklama (Google Ads)?",
-    "faq3A": "Google Ads donosi trenutne rezultate dok plaćate. SEO gradi trajni autoritet vašeg websitea koji radi i kada ne plaćate. Idealna strategija kombinuje oboje - Ads za kratkoročne ciljeve, SEO za dugoročan rast.",
-    "faq4Q": "Da li radite SEO za biznise van BiH?",
-    "faq4A": "Da. Radim SEO za biznise u regionu (Srbija, Hrvatska, Crna Gora) i na globalnom tržištu na engleskom jeziku. Kontaktirajte me za custom ponudu.",
-    "auditTag": "Besplatno · Bez obaveze",
-    "auditTitle": "Dobijte besplatni SEO audit vašeg websitea",
-    "auditDesc": "Analiziram vaš website i šaljem detaljan izvještaj sa konkretnim preporukama. Saznajte gdje gubite pozicije i šta treba popraviti.",
-    "auditCta": "Zatraži besplatni audit",
-    "svc5Title": "Meta Ads (Facebook i Instagram)",
-    "svc5Desc": "Plaćene kampanje koje donose poruke, pozive i upite sa vašeg lokalnog tržišta, uz kreative napravljene za Reels i jasno praćenje koliko košta svaki rezultat.",
-    "svc5_1": "Kampanje za poruke, pozive i leadove",
-    "svc5_2": "Reels i video kreative",
-    "svc5_3": "Ciljanje cijele Bosne i Hercegovine",
-    "svc5_4": "Instant forme i upiti preko WhatsAppa",
-    "svc5_5": "Testiranje kreativa, gašenje slabih oglasa",
-    "svc5_6": "Praćenje cijene po rezultatu i kvaliteta upita",
-    "result5Title": "Epoxy 387",
-    "result5Metric": "343 razgovora · 0,11 €",
-    "result5Desc": "Meta Ads Reels kampanja za firmu koja radi epoxy podove, 82% jeftiniji razgovor od sličnih oglasa.",
-    "result6Title": "Vorbild",
-    "result6Metric": "38 poziva · 1,12 € po pozivu",
-    "result6Desc": "Meta Ads kampanja za pozive za veleprodaju alu repromaterijala, kupci zovu direktno iz oglasa."
-  },
-  "growth": {
-    "label": "Organski rast",
-    "heading": "Rast organske vidljivosti,",
-    "headingAccent": "postepeno i predvidivo.",
-    "hint": "Skrolaj dalje",
-    "caption": "Ilustrativna kriva tipične SEO kampanje, ne podaci jednog klijenta.",
-    "captionLink": "Stvarni rezultati sa izvorom su u projektima ispod."
+    },
+    "copy": "Kopiraj",
+    "copied": "Kopirano"
   },
   "caseStudy": {
     "breadcrumbHome": "Početna",
     "breadcrumbProjects": "Portfolio",
-    "eyebrow": "Projekat",
     "clientLabel": "Klijent",
     "roleLabel": "Moja uloga",
     "periodLabel": "Period",
@@ -477,23 +298,22 @@
     "proofHeading": "Dokaz",
     "visitSite": "Posjeti sajt",
     "ctaHeading": "Želite ovakve rezultate za svoj sajt?",
-    "ctaText": "Počnite sa besplatnom SEO analizom - pokazaću vam gdje gubite pozicije i šta prvo treba popraviti.",
+    "ctaText": "Počnite sa besplatnom SEO analizom: pokazaću vam gdje gubite pozicije i šta prvo treba popraviti.",
     "ctaButton": "Zatraži besplatnu analizu",
-    "ctaServices": "Pogledaj SEO usluge",
     "otherProjects": "Još projekata"
   },
   "caseStudies": {
     "s-line": {
-      "title": "S-Line - sajt za auto salon i lokalni SEO",
-      "metaDescription": "Sajt i lokalni SEO za S-Line, auto salon iz Živinica: 965 organskih klikova, 10,8K impresija i prosječna Google pozicija 7 za tri mjeseca.",
-      "client": "S-Line d.o.o., Živinice",
+      "title": "S-Line: sajt za auto salon i lokalni SEO",
+      "metaDescription": "Sajt i lokalni SEO za S-Line, auto salon: 965 organskih klikova, 10,8K impresija i prosječna Google pozicija 7 za tri mjeseca.",
+      "client": "S-Line d.o.o.",
       "role": "Izrada sajta i SEO (ZT Media)",
       "period": "2026",
-      "summary": "S-Line je auto salon u Živinicama kod Tuzle koji uvozi provjerena polovna vozila iz Holandije, Njemačke i Belgije. Sajt treba dovesti lokalne kupce koji traže polovna vozila na području Tuzle i pretvoriti ih u pozive i posjete.",
+      "summary": "S-Line je auto salon koji uvozi provjerena polovna vozila iz Holandije, Njemačke i Belgije. Sajt treba dovesti kupce koji traže polovna vozila u okolini salona i pretvoriti ih u pozive i posjete.",
       "work": [
         "Izrada sajta sa stranicama za vozila, usluge, recenzije i kontakt, uz pozive i WhatsApp kao glavne puteve do konverzije.",
-        "Ciljanje lokalnih pretraga oko lokacije salona u Živinicama i šireg područja Tuzle.",
-        "Implementacija strukturiranih podataka - Google Search Console prepoznaje breadcrumbs i review snippets na sajtu.",
+        "Ciljanje lokalnih pretraga oko lokacije salona i šireg područja.",
+        "Implementacija strukturiranih podataka: Google Search Console prepoznaje breadcrumbs i review snippets na sajtu.",
         "Praćenje performansi u Search Consoleu i poboljšanje stranica prema upitima koji donose posjete."
       ],
       "results": [
@@ -514,19 +334,19 @@
           "label": "prosječna pozicija"
         }
       ],
-      "resultsNote": "Google Search Console, zadnja tri mjeseca (jul - oktobar 2026).",
-      "proofCaption": "Google Search Console - s-line-doo.com, zadnja tri mjeseca.",
+      "resultsNote": "Google Search Console, zadnja tri mjeseca (jul do oktobar 2026).",
+      "proofCaption": "Google Search Console, s-line-doo.com, zadnja tri mjeseca.",
       "siteCaption": "Početna stranica S-Line sajta."
     },
     "soccer365": {
-      "title": "Soccer365 - fudbalski portal građen za pretragu",
+      "title": "Soccer365: fudbalski portal građen za pretragu",
       "metaDescription": "Soccer365, fudbalski sajt na engleskom sa vodičima, taktikom i rang listama, dostigao je 100K impresija na Googleu i prosječnu poziciju 8,9 za tri mjeseca.",
       "client": "Soccer365",
       "role": "Izrada sajta i content SEO",
       "period": "2026",
       "summary": "Soccer365 je fudbalski sajt na engleskom jeziku koji pokriva vijesti, rezultate, Premier ligu, transfere, taktiku i Svjetsko prvenstvo. Vodiči odgovaraju na pitanja koja fudbalski mediji rijetko objasne, od formacija i uloga igrača do rang lista.",
       "work": [
-        "Izrada sajta sa jasnim tematskim cjelinama - vijesti, rezultati, vodiči, Premier liga, transferi, taktika i Svjetsko prvenstvo.",
+        "Izrada sajta sa jasnim tematskim cjelinama: vijesti, rezultati, vodiči, Premier liga, transferi, taktika i Svjetsko prvenstvo.",
         "Planiranje evergreen sadržaja prema potražnji: taktičke analize, vodiči za formacije i rang liste igrača.",
         "Dizajn dosljednih brendiranih naslovnih slika za svaki članak.",
         "Implementacija breadcrumb strukturiranih podataka i praćenje rasta u Search Consoleu."
@@ -549,20 +369,20 @@
           "label": "prosječan CTR"
         }
       ],
-      "resultsNote": "Google Search Console, zadnja tri mjeseca (jul - oktobar 2026). Impresije su krenule skoro od nule u julu.",
-      "proofCaption": "Google Search Console - soccer365.news, zadnja tri mjeseca.",
+      "resultsNote": "Google Search Console, zadnja tri mjeseca (jul do oktobar 2026). Impresije su krenule skoro od nule u julu.",
+      "proofCaption": "Google Search Console, soccer365.news, zadnja tri mjeseca.",
       "siteCaption": "Sekcija vodiča na Soccer365."
     },
     "fudbal365": {
-      "title": "Fudbal365 - BH fudbalski portal",
-      "metaDescription": "Fudbal365, BH fudbalski portal sa rezultatima, transferima i profilima igrača: 59K impresija na Googleu i prosječna pozicija 9,5 za tri mjeseca.",
+      "title": "Fudbal365: fudbalski portal",
+      "metaDescription": "Fudbal365, fudbalski portal sa rezultatima, transferima i profilima igrača: 59K impresija na Googleu i prosječna pozicija 9,5 za tri mjeseca.",
       "client": "Fudbal365",
       "role": "Izrada sajta i content SEO",
       "period": "2026",
-      "summary": "Fudbal365 je fudbalski portal na bosanskom jeziku koji pokriva reprezentaciju, BH fudbal, transfere i Ligu prvaka. Uz vijesti objavljuje profile igrača i vodiče koji donose posjete iz pretrage i kada vijest prođe.",
+      "summary": "Fudbal365 je fudbalski portal koji pokriva reprezentaciju, domaći fudbal, transfere i Ligu prvaka. Uz vijesti objavljuje profile igrača i vodiče koji donose posjete iz pretrage i kada vijest prođe.",
       "work": [
-        "Izrada portala sa rubrikama za rezultate, vodiče, BH fudbal, transfere i Ligu prvaka.",
-        "Pisanje profila igrača sa karijerom, transferima i statistikama za bh. fudbalere u inostranstvu.",
+        "Izrada portala sa rubrikama za rezultate, vodiče, domaći fudbal, transfere i Ligu prvaka.",
+        "Pisanje profila igrača sa karijerom, transferima i statistikama za fudbalere u inostranstvu.",
         "Implementacija breadcrumb i review snippet strukturiranih podataka, koje Search Console prepoznaje.",
         "Praćenje upita i pozicija u Search Consoleu za usmjeravanje novog sadržaja."
       ],
@@ -584,17 +404,17 @@
           "label": "prosječan CTR"
         }
       ],
-      "resultsNote": "Google Search Console, zadnja tri mjeseca (jul - oktobar 2026).",
-      "proofCaption": "Google Search Console - fudbal365.com, zadnja tri mjeseca.",
+      "resultsNote": "Google Search Console, zadnja tri mjeseca (jul do oktobar 2026).",
+      "proofCaption": "Google Search Console, fudbal365.com, zadnja tri mjeseca.",
       "siteCaption": "Početna stranica Fudbal365."
     },
     "alu-line-systems": {
-      "title": "Alu Line Systems - sajt i SEO za proizvođača",
-      "metaDescription": "Sajt i SEO za Alu Line Systems, proizvođača aluminijskih ograda i kapija iz Srebrenika: 4,6K impresija i 230 klikova od pokretanja u julu 2026.",
-      "client": "Alu Line Systems, Srebrenik",
+      "title": "Alu Line Systems: sajt i SEO za proizvođača",
+      "metaDescription": "Sajt i SEO za Alu Line Systems, proizvođača aluminijskih ograda i kapija: 4,6K impresija i 230 klikova od pokretanja u julu 2026.",
+      "client": "Alu Line Systems",
       "role": "Izrada sajta i SEO (ZT Media)",
       "period": "2026",
-      "summary": "Alu Line Systems izrađuje i montira aluminijske ograde, kapije i roletne po mjeri, bez podizvođača, i radi u BiH, Hrvatskoj, Sloveniji i Austriji. Sajt je trebao osvojiti pretrage na više tržišta i pretvoriti ih u upite za ponudu.",
+      "summary": "Alu Line Systems izrađuje i montira aluminijske ograde, kapije i roletne po mjeri, bez podizvođača, i radi na više evropskih tržišta. Sajt je trebao osvojiti pretrage na više tržišta i pretvoriti ih u upite za ponudu.",
       "work": [
         "Izrada sajta sa stranicama za usluge, lokacije, projekte i blog, uz pozive, WhatsApp i upit za ponudu kao puteve do konverzije.",
         "Izrada stranica za lokacije kako bi sajt pokrio pretrage na tržištima na kojima firma radi.",
@@ -620,16 +440,16 @@
         }
       ],
       "resultsNote": "Google Search Console, od pokretanja u julu do oktobra 2026. Domen je mlad, pa pozicije još rastu.",
-      "proofCaption": "Google Search Console - alu-line-systems.com, od pokretanja.",
+      "proofCaption": "Google Search Console, alu-line-systems.com, od pokretanja.",
       "siteCaption": "Početna stranica Alu Line Systems."
     },
     "kakolako": {
-      "title": "kakolako.org - SEO landing stranice za startup",
-      "metaDescription": "SEO landing stranice i on-page optimizacija za kakolako.org, bosanski startup, sa rastom organskih klikova u Google Search Consoleu.",
+      "title": "kakolako.org: SEO landing stranice za startup",
+      "metaDescription": "SEO landing stranice i on-page optimizacija za startup kakolako.org, sa rastom organskih klikova u Google Search Consoleu.",
       "client": "kakolako.org",
       "role": "Freelance SEO Specialist",
-      "period": "2022 - danas",
-      "summary": "kakolako.org je startup projekat usmjeren na lokalno BiH tržište. Cilj je bio izgraditi vidljivost na mladom domenu kroz landing stranice zasnovane na stvarnoj potražnji u pretrazi.",
+      "period": "2022 do danas",
+      "summary": "kakolako.org je startup projekat. Cilj je bio izgraditi vidljivost na mladom domenu kroz landing stranice zasnovane na stvarnoj potražnji u pretrazi.",
       "work": [
         "Izrada SEO landing stranica oko istraženih grupa ključnih riječi.",
         "Optimizacija strukture sajta i on-page elemenata za bolju pokrivenost ključnih riječi.",
@@ -642,13 +462,12 @@
         }
       ],
       "resultsNote": "Pogledajte Search Console screenshot ispod.",
-      "proofCaption": "Google Search Console - kakolako.org: rast organskih klikova nakon on-page SEO i content optimizacije."
+      "proofCaption": "Google Search Console, kakolako.org: rast organskih klikova nakon on-page SEO i content optimizacije."
     }
   },
   "metaAds": {
-    "label": "Meta Ads",
     "heading": "Meta Ads kampanje",
-    "description": "Facebook i Instagram kampanje za lokalne firme u Bosni i Hercegovini, napravljene da donesu poruke i pozive, a ne samo lajkove.",
+    "description": "Facebook i Instagram kampanje za firme, napravljene da donesu poruke i pozive, a ne samo lajkove.",
     "clientsLabel": "Klijenti",
     "clients": {
       "epoxy387": "Epoxy podovi",
@@ -676,7 +495,7 @@
           }
         ],
         "extra": "Druga kreativa donijela je 79 razgovora po 0,47 €, 26% ispod prosjeka sličnih oglasa.",
-        "caption": "Meta Ads Manager - Epoxy 387, kampanja za poruke, oktobar 2026."
+        "caption": "Meta Ads Manager, Epoxy 387, kampanja za poruke, oktobar 2026."
       },
       "vorbild": {
         "goal": "Pozivi",
@@ -695,9 +514,25 @@
             "label": "ukupno potrošeno"
           }
         ],
-        "caption": "Meta Ads Manager - Vorbild, kampanja za pozive, oktobar 2026."
+        "caption": "Meta Ads Manager, Vorbild, kampanja za pozive, oktobar 2026."
       }
     },
-    "sourceNote": "Rezultati iz Meta Ads Managera, oktobar 2026. Brojke su po kampanji, ne za cijeli ad account."
+    "sourceNote": "Rezultati iz Meta Ads Managera, oktobar 2026. Brojke su po kampanji, ne za cijeli ad account.",
+    "industryLabel": "Djelatnost",
+    "goalLabel": "Cilj"
+  },
+  "proof": {
+    "heading": "965 klikova za tri mjeseca",
+    "lead": "S-Line, auto salon: sajt i lokalni SEO, prosječna pozicija 7."
+  },
+  "footer": {
+    "pages": "Stranice",
+    "profiles": "Profili"
+  },
+  "work": {
+    "heading": "Radovi",
+    "seeAll": "Pogledaj sve projekte",
+    "pause": "Pauziraj",
+    "play": "Pokreni"
   }
 }

@@ -1,0 +1,67 @@
+import Image from "next/image";
+import Link from "next/link";
+import { useLocale, useTranslations } from "next-intl";
+
+/**
+ * Showcase: the S-Line Search Console screen across the container, then the
+ * kakolako.org screen beside its note. Both are the user's own exports; the
+ * captions are the ones the experience timeline carried.
+ */
+export default function ProofSection() {
+  const t = useTranslations("proof");
+  const te = useTranslations("experience");
+  const tp = useTranslations("portfolio");
+  const locale = useLocale();
+  const captions = (te.raw("timeline") as { caption?: string }[]).map((x) => x.caption);
+
+  return (
+    <section className="section section--flush-top" aria-labelledby="proof-heading">
+      <div className="container">
+        <div className="head">
+          <h2 id="proof-heading">{t("heading")}</h2>
+          <p className="lead">{t("lead")}</p>
+        </div>
+
+        <figure className="plate">
+          <div className="plate__frame" data-kind="product">
+            <Image
+              src="/images/s-line-gsc.png"
+              alt={captions[4] ?? ""}
+              width={1911}
+              height={766}
+              quality={90}
+              sizes="(min-width: 1440px) 1312px, 100vw"
+            />
+          </div>
+          <figcaption>
+            {captions[4]}{" "}
+            <Link href={`/${locale}/projekti/s-line`} className="link">
+              {tp("caseStudy")}
+            </Link>
+          </figcaption>
+        </figure>
+
+        <div className="grid-12 proof__pair">
+          <figure className="plate">
+            <div className="plate__frame" data-kind="product">
+              <Image
+                src="/images/kakolako-gsc.jpg"
+                alt={captions[1] ?? ""}
+                width={1099}
+                height={542}
+                quality={90}
+                sizes="(min-width: 1440px) 864px, 100vw"
+              />
+            </div>
+          </figure>
+          <div className="proof__note">
+            <p>{captions[1]}</p>
+            <Link href={`/${locale}/projekti/kakolako`} className="link">
+              {tp("caseStudy")}
+            </Link>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}

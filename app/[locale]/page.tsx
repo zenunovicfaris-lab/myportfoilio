@@ -1,43 +1,57 @@
-// Server component: only the sections that animate or hold state ship as client JS.
+// Server component: only the sections that hold state ship as client JS.
+import type { Metadata } from "next";
 import { setRequestLocale } from "next-intl/server";
 
-import HomeHero              from "../components/HomeHero";
-import PortfolioSection      from "../components/PortfolioSection";
-import MetaAdsSection        from "../components/MetaAdsSection";
-import ExperienceSection     from "../components/ExperienceSection";
-import EducationSection      from "../components/EducationSection";
-import ContactSection        from "../components/ContactSection";
-import EffectsLayer          from "../components/EffectsLayer";
-import GrowthScrollAnimation from "../components/GrowthScrollAnimation";
+import { INDEXABLE, SITE } from "../../lib/entity";
+
+import HomeHero from "../components/HomeHero";
+import ProofSection from "../components/ProofSection";
+import StatementSection from "../components/StatementSection";
+import PortfolioSection from "../components/PortfolioSection";
+import MetaAdsSection from "../components/MetaAdsSection";
+import ExperienceSection from "../components/ExperienceSection";
+import ContactSection from "../components/ContactSection";
+import ScrollLight from "../components/ScrollLight";
+import WorkMarquee from "../components/WorkMarquee";
+
+export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
+  const { locale } = await params;
+  return {
+    alternates: {
+      canonical: `${SITE}/${locale}`,
+      languages: {
+        en: `${SITE}/en`,
+        bs: `${SITE}/bs`,
+        "x-default": `${SITE}/en`,
+      },
+    },
+    robots: INDEXABLE,
+  };
+}
 
 export default async function Home({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
   setRequestLocale(locale);
 
   return (
-    <div className="relative">
-      <EffectsLayer />
-
-      {/* ═══ 1. HERO (id="about") ══════════════════════════════════════════ */}
+    <>
+      {/* 1. Hero (id="about"): the name and role, one sentence, the two actions */}
       <HomeHero />
-
-      {/* ═══ 2. GROWTH SCROLL ANIMATION ════════════════════════════════════ */}
-      <GrowthScrollAnimation />
-
-      {/* ═══ 3. PORTFOLIO (id="projects") ══════════════════════════════════ */}
+      {/* 2. Projects as a rail of picture cards (id="projects") */}
       <PortfolioSection />
-
-      {/* ═══ 3b. META ADS (id="ads") ═══════════════════════════════════════ */}
+      {/* 3. The portrait beside what Faris does, and the platforms he has worked with */}
+      <StatementSection />
+      {/* 4. The S-Line and kakolako.org Search Console screens */}
+      <ProofSection />
+      {/* 5. Meta Ads campaigns and clients (id="ads") */}
       <MetaAdsSection />
-
-      {/* ═══ 4+5. SKILLS & EXPERIENCE (id="resume") ════════════════════════ */}
+      {/* 6. Experience (id="resume") and education (id="education") */}
       <ExperienceSection />
-
-      {/* ═══ 5b. EDUCATION & LANGUAGES (id="education") ════════════════════ */}
-      <EducationSection />
-
-      {/* ═══ 6. CONTACT (id="contact") ══════════════════════════════════════ */}
+      {/* 7. The work as a slow, endless strip */}
+      <WorkMarquee />
+      {/* 8. Contact and the free audit form (id="contact") */}
       <ContactSection />
-    </div>
+      <ScrollLight />
+    </>
   );
 }

@@ -1,307 +1,115 @@
-"use client";
-
-import Image from "next/image";
-import { motion, useScroll, useTransform, AnimatePresence } from "framer-motion";
-import { useRef, useState } from "react";
+import { ChevronDown } from "lucide-react";
 import { useTranslations } from "next-intl";
+import type { IconType } from "react-icons";
+import {
+  SiCss,
+  SiGithub,
+  SiGooglesearchconsole,
+  SiHtml5,
+  SiJavascript,
+  SiNextdotjs,
+  SiReact,
+  SiSemrush,
+  SiTailwindcss,
+  SiTypescript,
+  SiWordpress,
+} from "react-icons/si";
 
-const TOOLS = [
-  { name: "CSS3",                  file: "CSS3.png"                  },
-  { name: "GitHub",                file: "GitHub.png"                },
-  { name: "Google Search Console", file: "google-search-console.png" },
-  { name: "HTML5",                 file: "HTML5.png"                 },
-  { name: "JavaScript",            file: "JavaScript.png"            },
-  { name: "Next.js",               file: "Next.js.png"               },
-  { name: "React",                 file: "React.png"                 },
-  { name: "SEMrush",               file: "semrush.png"               },
-  { name: "Tailwind CSS",          file: "Tailwind.png"              },
-  { name: "TypeScript",            file: "TypeScript.png"            },
-  { name: "WordPress",             file: "wordpress.png"             },
-] as const;
+import EducationSection from "./EducationSection";
 
-const TOOLS_VISIBLE_DEFAULT = 6;
+// Brand marks from Simple Icons, drawn in currentColor so every one is the same grey.
+const TOOLS: { name: string; Icon: IconType }[] = [
+  { name: "Google Search Console", Icon: SiGooglesearchconsole },
+  { name: "SEMrush", Icon: SiSemrush },
+  { name: "WordPress", Icon: SiWordpress },
+  { name: "Next.js", Icon: SiNextdotjs },
+  { name: "React", Icon: SiReact },
+  { name: "TypeScript", Icon: SiTypescript },
+  { name: "JavaScript", Icon: SiJavascript },
+  { name: "Tailwind CSS", Icon: SiTailwindcss },
+  { name: "HTML5", Icon: SiHtml5 },
+  { name: "CSS3", Icon: SiCss },
+  { name: "GitHub", Icon: SiGithub },
+];
 
 // Non-translatable static data per timeline entry (by index)
-// No `caption` here: it comes from the message files, and a static `caption: undefined`
-// spread after the message would wipe it out.
-const TIMELINE_STATIC: { muted?: boolean; current?: boolean; proof?: string }[] = [
+const TIMELINE_STATIC: { muted?: boolean; current?: boolean }[] = [
   { muted: true },
-  { proof: "/images/kakolako-gsc.jpg" },
   {},
   {},
-  { proof: "/images/s-line-gsc.png", current: true },
+  {},
+  { current: true },
 ];
 
 type TimelineMsg = {
-  period:  string;
-  role:    string;
+  period: string;
+  role: string;
   company: string;
   bullets: string[];
   caption?: string;
 };
 
-type TimelineEntry = TimelineMsg & {
-  muted?:   boolean;
-  current?: boolean;
-  proof?:   string;
-};
-
-const fadeUp = {
-  hidden: { opacity: 0, y: 28 },
-  show:   { opacity: 1, y: 0, transition: { duration: 0.6, ease: [0.16, 1, 0.3, 1] as const } },
-};
-
-const stagger = {
-  hidden: {},
-  show:   { transition: { staggerChildren: 0.07, delayChildren: 0.05 } },
-};
-
-const toolItemVariants = {
-  hidden: { opacity: 0, scale: 0.7 },
-  show:   { opacity: 1, scale: 1, transition: { duration: 0.35, ease: [0.16, 1, 0.3, 1] as const } },
-  exit:   { opacity: 0, scale: 0.7, transition: { duration: 0.2 } },
-};
-
+/**
+ * Rows: one disclosure per role, the period at the left edge, the role and company
+ * beside it, the bullets inside. The current role opens by default. Every bullet is
+ * in the server HTML whether a row is open or not.
+ */
 export default function ExperienceSection() {
   const t = useTranslations("experience");
 
-  const timelineRef    = useRef<HTMLDivElement>(null);
-  const [showAll, setShowAll] = useState(false);
-
-  const { scrollYProgress } = useScroll({
-    target: timelineRef,
-    offset: ["start 80%", "end 60%"],
-  });
-
-  const lineProgress = useTransform(scrollYProgress, [0, 1], [0, 1]);
-
-  const visibleTools = showAll ? TOOLS : TOOLS.slice(0, TOOLS_VISIBLE_DEFAULT);
-  const hiddenCount  = TOOLS.length - TOOLS_VISIBLE_DEFAULT;
-
-  const TIMELINE: TimelineEntry[] = (t.raw("timeline") as TimelineMsg[]).map((msg, i) => ({
+  const timeline = (t.raw("timeline") as TimelineMsg[]).map((msg, i) => ({
     ...msg,
     ...TIMELINE_STATIC[i],
   }));
 
   return (
-    <section id="resume" className="py-24 px-6 md:px-10 bg-[#0a0a0f]">
-      <div className="max-w-4xl mx-auto">
-
-        {/* -- Header */}
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, amount: 0.3 }}
-          transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] as const }}
-          className="mb-14"
-        >
-          <span className="inline-block text-[11px] font-semibold tracking-[0.18em] uppercase text-teal-400 mb-4 px-3.5 py-1.5 rounded-full border border-teal-500/20 bg-teal-500/8">
-            {t("label")}
-          </span>
-          <h2 className="font-[family-name:var(--font-space)] text-3xl md:text-4xl font-bold text-white mb-4 tracking-tight">
-            {t("heading")}
-          </h2>
-          <p className="text-gray-400 text-base leading-relaxed max-w-2xl">
-            {t("description")}
-          </p>
-        </motion.div>
-
-        {/* -- Tool icons row */}
-        <motion.div
-          variants={stagger}
-          initial="hidden"
-          whileInView="show"
-          viewport={{ once: true, amount: 0.2 }}
-          className="mb-16"
-        >
-          <motion.p
-            variants={fadeUp}
-            className="text-[10px] font-semibold tracking-[0.2em] uppercase text-gray-600 mb-6"
-          >
-            {t("technologiesLabel")}
-          </motion.p>
-
-          <motion.div variants={fadeUp} className="flex flex-wrap items-center gap-3">
-
-            {/* Visible tools */}
-            <AnimatePresence mode="popLayout">
-              {visibleTools.map((tool) => (
-                <motion.div
-                  key={tool.name}
-                  variants={toolItemVariants}
-                  initial="hidden"
-                  animate="show"
-                  exit="exit"
-                  layout
-                  whileHover={{ scale: 1.12, y: -4 }}
-                  transition={{ type: "spring", stiffness: 320, damping: 18 }}
-                  className="group relative flex flex-col items-center gap-2"
-                >
-                  <div className="w-14 h-14 rounded-full bg-[#1a1d27] border border-white/10 group-hover:border-teal-500/40 group-hover:bg-teal-500/6 transition-colors duration-300 overflow-hidden flex items-center justify-center p-2.5 shadow-[0_4px_20px_-6px_rgba(0,0,0,0.6)]">
-                    <Image
-                      src={`/tools/${tool.file}`}
-                      alt={tool.name}
-                      width={40}
-                      height={40}
-                      className="w-full h-full object-contain select-none"
-                      draggable={false}
-                    />
-                  </div>
-                  <span className="absolute -bottom-6 left-1/2 -translate-x-1/2 text-[9px] font-medium text-gray-500 group-hover:text-teal-400 whitespace-nowrap opacity-0 group-hover:opacity-100 transition-all duration-200 pointer-events-none">
-                    {tool.name}
-                  </span>
-                </motion.div>
-              ))}
-            </AnimatePresence>
-
-            {/* Show more / Show less button */}
-            <motion.button
-              layout
-              onClick={() => setShowAll((v) => !v)}
-              whileHover={{ scale: 1.05 }}
-              whileTap={{ scale: 0.97 }}
-              transition={{ type: "spring", stiffness: 320, damping: 20 }}
-              className="flex items-center gap-1.5 text-[12px] font-medium text-gray-400 hover:text-teal-400 transition-colors duration-200 px-3 py-1.5 rounded-full border border-white/10 hover:border-teal-500/30 bg-[#1a1d27] hover:bg-teal-500/5 whitespace-nowrap"
-            >
-              {showAll ? t("showLess") : t("showMore", { count: hiddenCount })}
-            </motion.button>
-
-          </motion.div>
-        </motion.div>
-
-        {/* Separator */}
-        <div className="h-px bg-gradient-to-r from-transparent via-white/10 to-transparent mb-16" />
-
-        {/* -- Journey label */}
-        <motion.div
-          initial={{ opacity: 0, y: 16 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, amount: 0.15 }}
-          transition={{ duration: 0.55, ease: [0.16, 1, 0.3, 1] as const }}
-          className="mb-10"
-        >
-          <p className="text-[10px] font-semibold tracking-[0.2em] uppercase text-gray-600 mb-8">
-            {t("journeyLabel")}
-          </p>
-        </motion.div>
-
-        {/* -- Timeline */}
-        <div className="relative" ref={timelineRef}>
-
-          {/* Background static line */}
-          <div className="absolute left-[7px] top-2 bottom-2 w-px bg-white/6" />
-
-          {/* Scroll-driven fill line */}
-          <motion.div
-            className="absolute left-[7px] top-2 w-px origin-top bg-gradient-to-b from-teal-400 via-teal-500/70 to-teal-500/20 shadow-[0_0_8px_rgba(20,184,166,0.6)]"
-            style={{
-              scaleY: lineProgress,
-              height: "calc(100% - 16px)",
-            }}
-          />
-
-          <div className="space-y-10">
-            {TIMELINE.map((entry, i) => (
-              <motion.div
-                key={`${entry.period}-${i}`}
-                initial={{ opacity: 0, x: -24 }}
-                whileInView={{ opacity: 1, x: 0 }}
-                viewport={{ once: true, amount: 0.2 }}
-                transition={{ delay: i * 0.1, duration: 0.6, ease: [0.16, 1, 0.3, 1] as const }}
-                className="flex gap-5 items-start"
-              >
-                {/* -- Node */}
-                <div className="relative z-10 shrink-0 mt-[3px]">
-                  <div className={`w-[15px] h-[15px] rounded-full border bg-[#0d0f16] flex items-center justify-center ${entry.muted ? "border-gray-600/40" : "border-teal-500/40"}`}>
-                    <div className={`w-[7px] h-[7px] rounded-full ${entry.muted ? "bg-gray-500" : "bg-teal-400 shadow-[0_0_6px_rgba(20,184,166,0.8)]"}`} />
-                  </div>
-                </div>
-
-                {/* -- Card */}
-                <motion.div
-                  whileHover={{ x: 4 }}
-                  transition={{ type: "spring", stiffness: 320, damping: 24 }}
-                  className={`flex-1 border rounded-2xl p-6 transition-colors duration-200 ${entry.muted ? "bg-[#0f1017] border-white/5 hover:border-white/10" : "bg-[#111218] border-white/8 hover:border-teal-500/20"}`}
-                >
-                  {/* Period + role */}
-                  <div className="flex flex-wrap items-start justify-between gap-2 mb-1">
-                    <h3 className={`font-semibold text-base leading-snug ${entry.muted ? "text-gray-400" : "text-white"}`}>
-                      {entry.role}
-                    </h3>
-                    <div className="flex items-center gap-2 shrink-0">
-                      {entry.current && (
-                        <span className="flex items-center gap-1.5 text-[10px] font-semibold px-2.5 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/25 text-emerald-400">
-                          <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" />
-                          {t("current")}
-                        </span>
-                      )}
-                      <span className={`text-[11px] font-bold font-mono px-2.5 py-1 rounded-full border ${entry.muted ? "bg-gray-500/10 border-gray-500/20 text-gray-500" : "bg-teal-500/10 border-teal-500/22 text-teal-400"}`}>
-                        {entry.period}
-                      </span>
-                    </div>
-                  </div>
-
-                  {/* Company */}
-                  <p className="text-sm font-medium text-gray-500 mb-4">
-                    {entry.company}
-                  </p>
-
-                  {/* Bullets */}
-                  <ul className="space-y-2 mb-5">
-                    {entry.bullets.map((b, bi) => (
-                      <li key={bi} className="flex items-start gap-2.5 text-sm text-gray-400 leading-relaxed">
-                        <span className={`mt-[5px] shrink-0 w-1.5 h-1.5 rounded-full ${entry.muted ? "bg-gray-600" : "bg-teal-500/60"}`} />
-                        {b}
-                      </li>
-                    ))}
-                  </ul>
-
-                  {/* -- Proof screenshot */}
-                  {entry.proof && (
-                    <div className="mt-2">
-                      <div className="flex items-center gap-2 mb-2">
-                        <p className="text-[10px] font-semibold tracking-[0.16em] uppercase text-gray-600">
-                          {t("trafficProofLabel")}
-                        </p>
-                        <span className="text-[9px] font-semibold px-2 py-0.5 rounded-full bg-teal-500/10 border border-teal-500/20 text-teal-500 tracking-wide">
-                          {t("liveData")}
-                        </span>
-                      </div>
-
-                      <div className="group/proof relative w-full rounded-xl overflow-hidden border border-white/10 bg-[#1a1d27]">
-                        <Image
-                          src={entry.proof}
-                          alt={entry.caption ?? t("trafficProofLabel")}
-                          width={1200}
-                          height={600}
-                          quality={90}
-                          sizes="(max-width: 768px) 100vw, 700px"
-                          className="w-full h-auto object-contain transition-transform duration-500 ease-out group-hover/proof:scale-[1.02] group-hover/proof:brightness-110"
-                        />
-                        <div
-                          aria-hidden
-                          className="absolute inset-0 bg-gradient-to-t from-black/30 via-transparent to-transparent pointer-events-none"
-                        />
-                        <div className="absolute inset-0 flex items-end justify-end p-3 opacity-0 group-hover/proof:opacity-100 transition-opacity duration-300 pointer-events-none">
-                          <span className="text-[9px] font-medium text-white/60 bg-black/40 px-2 py-1 rounded-full backdrop-blur-sm">
-                            {t("hoverZoom")}
-                          </span>
-                        </div>
-                      </div>
-
-                      {entry.caption && (
-                        <p className="mt-2 text-[11px] text-gray-500 leading-snug">
-                          {entry.caption}
-                        </p>
-                      )}
-                    </div>
-                  )}
-                </motion.div>
-              </motion.div>
-            ))}
-          </div>
+    <section id="resume" className="section" aria-labelledby="resume-heading">
+      <div className="container">
+        <div className="head">
+          <h2 id="resume-heading">{t("heading")}</h2>
+          <p className="lead">{t("description")}</p>
         </div>
 
+        <ol className="rows">
+          {timeline.map((entry, i) => (
+            <li key={`${entry.period}-${i}`} className={entry.muted ? "row--muted" : undefined} data-light>
+              <details className="disclosure" open={entry.current}>
+                <summary>
+                  <span className="row__period mono label">{entry.period}</span>
+                  <h3 className="row__title">
+                    {entry.role}
+                    <span className="label">{entry.company}</span>
+                  </h3>
+                  <span className="row__state label">
+                    {entry.current && t("current")}
+                    <ChevronDown size={20} className="row__chevron" aria-hidden="true" />
+                  </span>
+                </summary>
+                <div className="row__body">
+                  <ul>
+                    {entry.bullets.map((b, bi) => (
+                      <li key={bi}>{b}</li>
+                    ))}
+                  </ul>
+                </div>
+              </details>
+            </li>
+          ))}
+        </ol>
+
+        <div className="tools">
+          <p className="label">{t("technologiesLabel")}</p>
+          <ul className="tool-list">
+            {TOOLS.map(({ name, Icon }) => (
+              <li key={name}>
+                <Icon size={18} aria-hidden="true" />
+                {name}
+              </li>
+            ))}
+          </ul>
+        </div>
+
+        <EducationSection />
       </div>
     </section>
   );

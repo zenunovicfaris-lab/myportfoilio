@@ -1,0 +1,291 @@
+/* Hallmark · page styles for /projekti/[slug] · the stamp is in app/globals.css */
+
+/* ── Breadcrumb ───────────────────────────────────────────────────── */
+.cs-crumbs ol {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2xs) var(--space-xs);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: var(--text-sm);
+  color: var(--color-muted);
+}
+.cs-crumbs a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 32px;
+}
+.cs-crumbs a:focus-visible {
+  outline: 2px solid var(--color-focus);
+  outline-offset: 2px;
+}
+.cs-crumbs__sep {
+  color: var(--color-faint);
+}
+.cs-crumbs [aria-current] {
+  color: var(--color-ink-2);
+}
+
+/* ── Hero (Banner): the client at the display size, the kind of work under it ─ */
+.cs-hero {
+  padding-top: var(--space-lg);
+  /* 40px, with the results section's own top, keeps the band under the facts inside 160px (79) */
+  padding-bottom: var(--space-xl);
+}
+.cs-hero__title {
+  max-width: none;
+  margin-top: var(--space-2xl);
+  font-size: var(--text-display);
+  line-height: 1.05;
+  letter-spacing: var(--tracking-display);
+  text-wrap: balance;
+}
+.cs-hero__title > span {
+  display: block;
+}
+.cs-hero__kind {
+  max-width: 32ch;
+  margin-top: var(--space-md);
+  font-size: var(--text-title);
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+.cs-hero__foot {
+  margin-top: var(--space-2xl);
+  align-items: end;
+  row-gap: var(--space-xl);
+}
+.cs-hero__text {
+  grid-column: 1 / span 7;
+  display: grid;
+  gap: var(--space-xl);
+}
+.cs-hero__text .lead {
+  max-width: 54ch;
+}
+.cs-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+}
+.cs-facts {
+  grid-column: 9 / -1;
+  margin: 0;
+  border-bottom: var(--rule-hair) solid var(--color-rule);
+}
+.cs-facts > div,
+.cs-facts > div:first-child {
+  border-top: var(--rule-hair) solid var(--color-rule);
+}
+.cs-facts dd {
+  color: var(--color-ink-2);
+}
+@media (max-width: 60rem) {
+  .cs-hero__text,
+  .cs-facts {
+    grid-column: 1 / -1;
+  }
+}
+@media (max-width: 40rem) {
+  .cs-hero__title {
+    margin-top: var(--space-xl);
+  }
+  .cs-hero__foot {
+    margin-top: var(--space-xl);
+  }
+  /* a phone keeps each fact on one line: the label left, the value right */
+  .cs-facts > div {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+    gap: var(--space-md);
+  }
+}
+
+/* ── Results: the figures under one hairline, the source under them ── */
+.cs-figures {
+  grid-template-columns: repeat(var(--cs-count, 4), minmax(0, 1fr));
+  padding-top: var(--space-xl);
+  border-top: var(--rule-hair) solid var(--color-rule);
+}
+.cs-figures .figure-value {
+  font-size: var(--text-display-s);
+  line-height: 1;
+}
+.cs-figures .label {
+  display: block;
+  margin-top: var(--space-sm);
+}
+.cs-statement {
+  padding-top: var(--space-xl);
+  border-top: var(--rule-hair) solid var(--color-rule);
+}
+.cs-statement > p {
+  max-width: 28ch;
+  font-size: var(--text-section);
+  line-height: 1.15;
+  letter-spacing: var(--tracking-display);
+  text-wrap: balance;
+}
+.cs-note {
+  max-width: 62ch;
+  margin-top: var(--space-xl);
+}
+@media (max-width: 60rem) {
+  .cs-figures {
+    grid-template-columns: repeat(min(var(--cs-count, 4), 2), minmax(0, 1fr));
+    row-gap: var(--space-xl);
+  }
+  .cs-figures > div:nth-child(odd) {
+    padding-left: 0;
+    border-left: 0;
+  }
+  .cs-figures > div:nth-child(even) {
+    padding-left: var(--space-md);
+  }
+}
+
+/* ── Work: the head to the left, numbered hairline rows to the right ─ */
+.cs-work {
+  align-items: start;
+  row-gap: var(--space-xl);
+}
+.cs-work__head {
+  grid-column: 1 / span 4;
+}
+.cs-work__body {
+  grid-column: 6 / -1;
+  min-width: 0;
+}
+.cs-steps {
+  border-top: var(--rule-hair) solid var(--color-rule);
+  border-bottom: var(--rule-hair) solid var(--color-rule);
+}
+.cs-steps > li {
+  display: grid;
+  grid-template-columns: var(--space-2xl) minmax(0, 1fr);
+  gap: var(--space-md);
+  align-items: baseline;
+  padding-block: var(--space-lg);
+}
+.cs-steps > li > p {
+  max-width: 52ch;
+  font-size: var(--text-lg);
+  line-height: 1.45;
+  color: var(--color-ink-2);
+}
+.cs-tools {
+  display: grid;
+  gap: var(--space-sm);
+  margin-top: var(--space-2xl);
+}
+.cs-tools .tags {
+  margin: 0;
+}
+@media (max-width: 60rem) {
+  .cs-work > * {
+    grid-column: 1 / -1;
+  }
+}
+@media (max-width: 40rem) {
+  .cs-steps > li {
+    grid-template-columns: var(--space-xl) minmax(0, 1fr);
+    gap: var(--space-sm);
+  }
+  .cs-steps > li > p {
+    font-size: var(--text-md);
+  }
+}
+
+/* ── The site beside its caption ──────────────────────────────────── */
+.cs-site {
+  align-items: end;
+}
+.cs-site > .plate__frame {
+  grid-column: 1 / span 8;
+}
+.cs-site > figcaption {
+  grid-column: 9 / -1;
+  display: grid;
+  gap: var(--space-md);
+  justify-items: start;
+  margin-top: 0;
+  font-size: var(--text-md);
+  color: var(--color-ink-2);
+}
+.cs-site .link:focus-visible {
+  outline: 2px solid var(--color-focus);
+  outline-offset: 2px;
+}
+@media (max-width: 60rem) {
+  .cs-site {
+    row-gap: var(--space-md);
+  }
+  .cs-site > * {
+    grid-column: 1 / -1 !important;
+  }
+}
+
+/* ── Other case studies: a ruled index ────────────────────────────── */
+.cs-more {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-bottom: var(--rule-hair) solid var(--color-rule);
+}
+.cs-more > li {
+  border-top: var(--rule-hair) solid var(--color-rule);
+}
+.cs-more__link {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  column-gap: var(--gap-columns);
+  row-gap: var(--space-2xs);
+  align-items: baseline;
+  padding-block: var(--space-lg);
+  color: var(--color-ink-2);
+  text-decoration: none;
+  transition: color var(--dur-short) var(--ease-out);
+}
+.cs-more__name {
+  grid-column: 1 / span 5;
+  font-family: var(--font-display);
+  font-size: var(--text-title);
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+}
+.cs-more__kind {
+  grid-column: 6 / span 4;
+}
+.cs-more__figure {
+  grid-column: 10 / -1;
+  justify-self: end;
+  text-align: right;
+}
+.cs-more__link:hover {
+  color: var(--color-ink);
+}
+.cs-more__link:hover .label {
+  color: var(--color-ink-2);
+}
+.cs-more__link .label {
+  transition: color var(--dur-short) var(--ease-out);
+}
+.cs-more__link:active {
+  color: var(--color-ink-2);
+}
+.cs-more__link:focus-visible {
+  outline: 2px solid var(--color-focus);
+  outline-offset: 2px;
+}
+@media (max-width: 60rem) {
+  .cs-more__link > * {
+    grid-column: 1 / -1;
+    justify-self: start;
+    text-align: left;
+  }
+  .cs-more__name {
+    margin-bottom: var(--space-2xs);
+  }
+}

@@ -1,10 +1,17 @@
 {
-  "version": 1,
+  "version": 2,
   "skills": {
+    "hallmark": {
+      "source": "Nutlope/hallmark",
+      "commit": "04977e15f3dfd6ee4b74c887dac3eb52665d6c92",
+      "sourceType": "github",
+      "skillPath": "skills/hallmark/SKILL.md",
+      "computedHash": "e5d4ee5cf0af2dcc81a23ef49b587fbfd71236ff9f9df9da12d3bf347e26e572"
+    },
     "humanizer": {
       "source": "blader/humanizer",
       "sourceType": "github",
-      "computedHash": "f51f1d5ad947aa7cc2d2084a49667aa39522eebbaee3794f614f39866ec91a28"
+      "computedHash": "0382a80d0b24641033b1c0faac308109851c2fb0c6da59f089f172e8e2a8a548"
     }
   }
 }

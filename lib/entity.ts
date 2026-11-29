@@ -111,3 +111,16 @@ export const ORGANIZATION = {
   name: "ZT Media",
   url: ORG_URL,
 } as const;
+
+/** Robots directives for every indexable page. Not set in the layout, so 404s carry only noindex. */
+export const INDEXABLE = {
+  index: true,
+  follow: true,
+  googleBot: {
+    index: true,
+    follow: true,
+    "max-video-preview": -1,
+    "max-image-preview": "large" as const,
+    "max-snippet": -1,
+  },
+};
