@@ -8,6 +8,7 @@ import type { CSSProperties } from "react";
 import { routing } from "../../../../i18n/routing";
 import { SITE, PERSON_ID, INDEXABLE } from "../../../../lib/entity";
 import { CASE_STUDY_SLUGS, projectBySlug, type CaseStudyMsg } from "../../../../lib/projects";
+import { servicesForCase, type ServiceMsg } from "../../../../lib/services";
 
 import "./case-study.css";
 
@@ -96,6 +97,9 @@ export default async function CaseStudyPage({ params }: Props) {
 
   const t = await getTranslations("caseStudy");
   const tAll = await getTranslations("caseStudies");
+  const ts = await getTranslations("services");
+  const serviceItems = ts.raw("items") as Record<string, ServiceMsg>;
+  const services = servicesForCase(slug).map((s) => ({ slug: s, name: serviceItems[s].name }));
   const url = `${SITE}/${locale}/projekti/${slug}`;
 
   const others = CASE_STUDY_SLUGS.filter((s) => s !== slug).map((s) => {
@@ -122,6 +126,7 @@ export default async function CaseStudyPage({ params }: Props) {
     image: `${SITE}${project.image.src}`,
     author: { "@type": "Person", "@id": PERSON_ID, name: "Faris Zenunović" },
     about: msg.client,
+    ...(msg.takeaway ? { abstract: msg.takeaway } : {}),
     keywords: tags.join(", "),
   };
 
@@ -213,6 +218,21 @@ export default async function CaseStudyPage({ params }: Props) {
                     <dd>{f.value}</dd>
                   </div>
                 ))}
+                {services.length > 0 && (
+                  <div>
+                    <dt className="label">{ts("serviceLabel")}</dt>
+                    <dd>
+                      {services.map((s, i) => (
+                        <span key={s.slug}>
+                          {i > 0 && ", "}
+                          <Link href={`/${locale}/usluge/${s.slug}`} className="link">
+                            {s.name}
+                          </Link>
+                        </span>
+                      ))}
+                    </dd>
+                  </div>
+                )}
               </dl>
             </div>
           </div>
@@ -224,6 +244,8 @@ export default async function CaseStudyPage({ params }: Props) {
             <div className="head">
               <h2 id="cs-results">{t("resultsHeading")}</h2>
             </div>
+
+            {msg.takeaway && <p className="takeaway">{msg.takeaway}</p>}
 
             {figures.length > 0 && (
               <dl className="figures cs-figures" style={{ "--cs-count": figures.length } as CSSProperties}>

@@ -29,7 +29,7 @@
     "resultsHeading": "Results",
     "resultsIntro": "A few measurable outcomes from recent years.",
     "result1": "Ranked eko-box.hr to an average Google position of 2, with 2,340 clicks and 34,600 impressions and no paid links.",
-    "result2": "Auratherm, an outdoor sauna manufacturer: a website with 490 organic clicks in three months, a 14.9% CTR and an average position of 6.",
+    "result2": "Auratherm, an outdoor sauna manufacturer: a website with 1,180 organic clicks since April 2026, a 14.3% CTR and an average position of 5.8.",
     "result3": "esports.net: contributed technical SEO and content restructuring on a site with over 43,000 organic keywords.",
     "result4": "99bitcoins.com: SEO content work on a site with a domain authority score of 51 and over 76,000 monthly organic visits.",
     "expertiseHeading": "Areas of work",
@@ -50,7 +50,8 @@
       "projects": "Portfolio",
       "resume": "Resume",
       "contact": "Contact",
-      "ads": "Meta Ads"
+      "ads": "Meta Ads",
+      "services": "Services"
     },
     "menu": "Menu",
     "skip": "Skip to content",
@@ -82,7 +83,7 @@
     "projects": [
       {
         "title": "Car Dealer Website & Local SEO – S-Line",
-        "description": "Website and local SEO for S-Line, a used-car importer and dealership. 965 organic clicks at an average position of 7 in the last three months.",
+        "description": "Website and local SEO for S-Line, a used-car importer and dealership. 2,140 organic clicks and 27.8K impressions since launch in May 2026, at an average position of 6.8.",
         "tags": [
           "Web Development",
           "Local SEO",
@@ -91,12 +92,22 @@
       },
       {
         "title": "Website & SEO – Auratherm",
-        "description": "Website and SEO for Auratherm, a manufacturer of outdoor saunas and hot tubs with its own production. Built in Next.js, with an average Google position of 6 and a 14.9% CTR over the last three months.",
+        "description": "Website and SEO for Auratherm, a manufacturer of outdoor saunas and hot tubs with its own production. Built in Next.js: 1,180 organic clicks since launch in April 2026, a 14.3% CTR and an average Google position of 5.8.",
         "tags": [
           "Next.js",
           "React",
           "SEO",
           "Technical SEO"
+        ]
+      },
+      {
+        "title": "Website for a Medical Product – Cooldown Adria",
+        "description": "Website for Cooldown Adria, the general distributor of Swiss Cool Down cold wraps for Croatia and Slovenia. Built in Next.js, with a 3D animation of how the wrap goes on, video instructions, a set catalogue and order and demo request forms.",
+        "tags": [
+          "Website",
+          "Next.js",
+          "3D Animation",
+          "SEO"
         ]
       },
       {
@@ -110,7 +121,7 @@
       },
       {
         "title": "Football Portal – Fudbal365",
-        "description": "Football portal covering the national team, domestic football, transfers and the Champions League, with player profiles and guides. 59K impressions at an average position of 9.5 in three months.",
+        "description": "Football portal covering the national team, domestic football, transfers and the Champions League, with player profiles and guides. 228K impressions and 1,020 organic clicks since July 2026.",
         "tags": [
           "Content SEO",
           "News SEO",
@@ -119,7 +130,7 @@
       },
       {
         "title": "Manufacturer Website & SEO – Alu Line Systems",
-        "description": "Website and SEO for an aluminium fence, gate and shutter manufacturer working across several European markets. 4.6K impressions and 230 clicks since launch in July 2026.",
+        "description": "Website and SEO for an aluminium fence, gate and shutter manufacturer working across several European markets. 31.2K impressions and 802 organic clicks since launch in July 2026.",
         "tags": [
           "Web Development",
           "Local SEO",
@@ -136,12 +147,22 @@
         ]
       },
       {
-        "title": "Exam Prep App – Akademija znanja",
-        "description": "Web app for candidates preparing for the written police (MUP TK) entrance test: daily challenges, a full exam simulation, mistake review and progress tracking with ranks and XP. Its Meta campaign brought 60 conversations at 0.19 € each.",
+        "title": "Police Exam Prep App – Akademija znanja",
+        "description": "Web app for the written police entrance test across Bosnia and Herzegovina: MUP TK, KS, USK, ZDK, HNK, BPK, Canton 10, the Court Police and Brčko District Police, with over 4,000 questions. A step-by-step learning path, mock exams, mistake review and an exam-readiness score. Its Meta campaign brought 60 conversations at 0.19 € each.",
         "tags": [
           "Web App",
-          "Gamification",
           "EdTech",
+          "Next.js",
+          "Meta Ads"
+        ]
+      },
+      {
+        "title": "Video Ad App – ZT Clips",
+        "description": "Web app where a small business turns its own phone photos and clips into three finished 9:16 videos for Facebook and Instagram: script, voice-over in the local language, captions, music and an end card with the logo. Each video opens with a different hook, ready for A/B tests in Meta Ads. Invite-only pilot.",
+        "tags": [
+          "Web App",
+          "AI",
+          "Video",
           "Meta Ads"
         ]
       },
@@ -183,7 +204,7 @@
         "company": "Independent Clients",
         "bullets": [
           "Planned and delivered SEO and web projects end to end for clients across industries, building sites from scratch in Next.js, React, and TypeScript plus WordPress for lighter requirements.",
-          "Ranked eko-box.hr to an average Google position of 2 (2,340 clicks, 34,600 impressions) with no paid links, and delivered the website and SEO for Auratherm, an outdoor sauna manufacturer (490 organic clicks in three months, 14.9% CTR, average position 6).",
+          "Ranked eko-box.hr to an average Google position of 2 (2,340 clicks, 34,600 impressions) with no paid links, and delivered the website and SEO for Auratherm, an outdoor sauna manufacturer (1,180 organic clicks since April 2026, a 14.3% CTR, average position 5.8).",
           "Developed and optimized SEO landing pages for kakolako.org, improving keyword coverage and click-through rates."
         ],
         "caption": "Google Search Console, kakolako.org: organic click growth following on-page SEO and content optimization."
@@ -219,7 +240,7 @@
           "Lead SEO strategy and full website builds for agency clients across automotive, manufacturing, and retail.",
           "Run Meta Ads (Facebook and Instagram) campaigns for businesses in fencing, epoxy flooring and wholesale; the best Epoxy 387 creative brought 343 conversations at 0.11 € each."
         ],
-        "caption": "Google Search Console, s-line-doo.com: 965 clicks and 10.8K impressions in the last three months, average position 7."
+        "caption": "Google Search Console, s-line-doo.com: 2,140 clicks and 27.8K impressions since launch in May 2026, average position 6.8."
       }
     ]
   },
@@ -305,7 +326,7 @@
   "caseStudies": {
     "s-line": {
       "title": "S-Line: car dealer website and local SEO",
-      "metaDescription": "Website and local SEO for S-Line, a used-car dealership: 965 organic clicks, 10.8K impressions and an average Google position of 7 in three months.",
+      "metaDescription": "Website and local SEO for S-Line, a used-car dealership: 2,140 organic clicks, 27.8K impressions and an average Google position of 6.8 since launch in May 2026.",
       "client": "S-Line d.o.o.",
       "role": "Web development & SEO (ZT Media)",
       "period": "2026",
@@ -318,25 +339,26 @@
       ],
       "results": [
         {
-          "value": "965",
+          "value": "2.14K",
           "label": "organic clicks"
         },
         {
-          "value": "10.8K",
+          "value": "27.8K",
           "label": "impressions"
         },
         {
-          "value": "8.9%",
+          "value": "7.7%",
           "label": "average CTR"
         },
         {
-          "value": "7",
+          "value": "6.8",
           "label": "average position"
         }
       ],
-      "resultsNote": "Google Search Console, last three months (July to October 2026).",
-      "proofCaption": "Google Search Console, s-line-doo.com, last three months.",
-      "siteCaption": "S-Line homepage."
+      "resultsNote": "Google Search Console, from launch in May to December 2026.",
+      "proofCaption": "Google Search Console, s-line-doo.com, since launch.",
+      "siteCaption": "S-Line homepage.",
+      "takeaway": "From launch in May to December 2026 the S-Line site brought 2,140 organic clicks from 27.8K Google impressions, at an average position of 6.8."
     },
     "soccer365": {
       "title": "Soccer365: football publisher built for search",
@@ -371,11 +393,12 @@
       ],
       "resultsNote": "Google Search Console, last three months (July to October 2026). Impressions climbed from near zero in July.",
       "proofCaption": "Google Search Console, soccer365.news, last three months.",
-      "siteCaption": "Soccer365 guides section."
+      "siteCaption": "Soccer365 guides section.",
+      "takeaway": "Starting from near zero in July, Soccer365 reached 100K Google impressions and 455 organic clicks in three months."
     },
     "fudbal365": {
       "title": "Fudbal365: football portal",
-      "metaDescription": "Fudbal365, a football portal with results, transfers and player profiles: 59K Google impressions and an average position of 9.5 in three months.",
+      "metaDescription": "Fudbal365, a football portal with results, transfers and player profiles: 228K Google impressions and 1,020 organic clicks since July 2026.",
       "client": "Fudbal365",
       "role": "Web development & content SEO",
       "period": "2026",
@@ -388,29 +411,30 @@
       ],
       "results": [
         {
-          "value": "59K",
+          "value": "228K",
           "label": "impressions"
         },
         {
-          "value": "400",
+          "value": "1.02K",
           "label": "organic clicks"
         },
         {
-          "value": "9.5",
+          "value": "10.9",
           "label": "average position"
         },
         {
-          "value": "0.7%",
-          "label": "average CTR"
+          "value": "10.1",
+          "label": "position for “rezultati fudbal”, 27.8K impressions"
         }
       ],
-      "resultsNote": "Google Search Console, last three months (July to October 2026).",
-      "proofCaption": "Google Search Console, fudbal365.com, last three months.",
-      "siteCaption": "Fudbal365 homepage."
+      "resultsNote": "Google Search Console, July to December 2026.",
+      "proofCaption": "Google Search Console, fudbal365.com, since July 2026.",
+      "siteCaption": "Fudbal365 homepage.",
+      "takeaway": "From July to December 2026 Fudbal365 reached 228K Google impressions and 1,020 organic clicks, at an average position of 10.9."
     },
     "alu-line-systems": {
       "title": "Alu Line Systems: manufacturer website and SEO",
-      "metaDescription": "Website and SEO for Alu Line Systems, an aluminium fence and gate manufacturer: 4.6K impressions and 230 clicks since launch in July 2026.",
+      "metaDescription": "Website and SEO for Alu Line Systems, an aluminium fence and gate manufacturer: 31.2K impressions and 802 organic clicks since launch in July 2026.",
       "client": "Alu Line Systems",
       "role": "Web development & SEO (ZT Media)",
       "period": "2026",
@@ -423,25 +447,26 @@
       ],
       "results": [
         {
-          "value": "4.6K",
+          "value": "31.2K",
           "label": "impressions"
         },
         {
-          "value": "230",
+          "value": "802",
           "label": "organic clicks"
         },
         {
-          "value": "5%",
+          "value": "2.6%",
           "label": "average CTR"
         },
         {
-          "value": "20.5",
-          "label": "average position"
+          "value": "7",
+          "label": "position for “aluminijske ograde cijena po metru bih” (aluminium fence price per metre)"
         }
       ],
-      "resultsNote": "Google Search Console, from launch in July to October 2026. A young domain, so positions are still climbing.",
+      "resultsNote": "Google Search Console, from launch in July to December 2026. The domain is young, so positions are still climbing.",
       "proofCaption": "Google Search Console, alu-line-systems.com, since launch.",
-      "siteCaption": "Alu Line Systems homepage."
+      "siteCaption": "Alu Line Systems homepage.",
+      "takeaway": "From launch in July to December 2026 the Alu Line Systems site reached 31.2K Google impressions and 802 organic clicks, and it holds an average position of 7 for “aluminijske ograde cijena po metru bih”."
     },
     "kakolako": {
       "title": "kakolako.org: startup SEO landing pages",
@@ -522,8 +547,8 @@
     "goalLabel": "Goal"
   },
   "proof": {
-    "heading": "965 clicks in three months",
-    "lead": "S-Line, a car dealer: website and local SEO, average position 7."
+    "heading": "2,140 clicks since launch",
+    "lead": "S-Line, a car dealer: website and local SEO, average position 6.8."
   },
   "footer": {
     "pages": "Pages",
@@ -534,5 +559,225 @@
     "seeAll": "See all projects",
     "pause": "Pause",
     "play": "Play"
+  },
+  "services": {
+    "nav": "Services",
+    "breadcrumb": "Services",
+    "heading": "Services",
+    "metaTitle": "Services: SEO, web development and Meta Ads | Faris Zenunović",
+    "metaDescription": "SEO, fast Next.js websites and Meta Ads campaigns for businesses worldwide. Remote work, in English, with results you can check in Search Console and Ads Manager.",
+    "lead": "Three things I do for businesses that want customers from search and social. Remote, in English, with results you can check yourself.",
+    "homeHeading": "What I do",
+    "homeLead": "The site, the search traffic and the ads that bring customers to it. One of them, or all three.",
+    "forLabel": "For",
+    "formatLabel": "Format",
+    "formatValue": "Remote, clients worldwide",
+    "startLabel": "First step",
+    "startValue": "A free audit of your site",
+    "includedHeading": "What’s included",
+    "processHeading": "How we work",
+    "proofHeading": "Results from real projects",
+    "proofAdsNote": "Results from Meta Ads Manager, October 2026, per campaign.",
+    "proofAdsLink": "See the campaigns",
+    "faqHeading": "Questions",
+    "readMore": "Read more",
+    "allServices": "All services",
+    "serviceLabel": "Service",
+    "ctaHeading": "Tell me about your site",
+    "ctaText": "Send your website and what you want to achieve. I’ll look at it and reply by email with the first findings.",
+    "ctaButton": "Request a free audit",
+    "faq": [
+      {
+        "q": "Do you work with clients abroad?",
+        "a": "Yes. All of my work is remote: email, video calls and shared reports, in English."
+      },
+      {
+        "q": "How much does it cost?",
+        "a": "It depends on the scope: how big the site is, how many markets and languages, and how much content it needs. After the free audit you get a written quote before any work starts."
+      },
+      {
+        "q": "How do we start?",
+        "a": "Send your website and a line about your goal through the contact form. I review the site and reply by email with the first findings and a suggested plan."
+      },
+      {
+        "q": "Can I combine services?",
+        "a": "Yes, and they work best together: a website that is ready for search, then SEO or Meta Ads that bring people to it."
+      }
+    ],
+    "items": {
+      "seo": {
+        "name": "SEO",
+        "title": "SEO for businesses that want customers from Google",
+        "short": "Technical SEO, content and structured data that bring clicks from Google and visibility in AI search.",
+        "metaTitle": "SEO services: technical SEO, content and AI search | Faris Zenunović",
+        "metaDescription": "SEO for businesses worldwide: technical audits, content built on real search demand, structured data and visibility in AI search. Case studies with Search Console figures.",
+        "lead": "Your customers search before they buy, on Google and more and more in ChatGPT and Perplexity. I make sure they find your site, and that the page they land on answers them.",
+        "forWho": "Businesses and publishers whose customers search before they buy",
+        "included": [
+          {
+            "title": "Technical audit",
+            "text": "Crawling, indexing, speed, Core Web Vitals and site structure, checked page by page, with the fixes in order of impact."
+          },
+          {
+            "title": "Keyword and competitor research",
+            "text": "What your customers actually search for, which pages rank for it today and where the gaps are."
+          },
+          {
+            "title": "Content and on-page",
+            "text": "Pages and articles built around real search demand: titles, headings, internal links and copy that answers the question."
+          },
+          {
+            "title": "Structured data",
+            "text": "Schema markup, so Google and AI assistants understand who you are, what you offer and which page to show."
+          },
+          {
+            "title": "Visibility in AI search",
+            "text": "Clear, quotable pages that ChatGPT, Perplexity and Google’s AI Overviews can cite and link to."
+          },
+          {
+            "title": "Monthly reporting",
+            "text": "Clicks, impressions and positions from Google Search Console, and what changes next month."
+          }
+        ],
+        "process": [
+          "A free audit of your site and your market, with the first findings by email.",
+          "A plan: what to fix, what to write and in which order.",
+          "The work itself: technical fixes, new pages and content.",
+          "Monthly tracking in Search Console, adjusting to the queries that bring traffic."
+        ],
+        "faq": [
+          {
+            "q": "How long does SEO take to show results?",
+            "a": "Impressions usually start to move within weeks of the fixes and new pages being indexed; steady traffic takes months. Soccer365 went from near zero impressions to 100K in three months."
+          },
+          {
+            "q": "Can you do SEO for a site in English or in several languages?",
+            "a": "Yes. Soccer365 is an English-language site and Alu Line Systems targets several European markets. Research is done for each market and language separately."
+          },
+          {
+            "q": "Do you also build the website?",
+            "a": "Yes, when the site itself is what holds the SEO back. See web development."
+          },
+          {
+            "q": "What do you need from me to start?",
+            "a": "Access to Google Search Console, and access to the site or to the person who maintains it."
+          }
+        ]
+      },
+      "web-development": {
+        "name": "Web development",
+        "title": "Fast websites built to rank and to convert",
+        "short": "Next.js websites that load fast, are ready for search from day one and turn visitors into calls and inquiries.",
+        "metaTitle": "Web development: fast Next.js websites built for SEO | Faris Zenunović",
+        "metaDescription": "Fast Next.js websites for businesses worldwide, with SEO built in from day one: clean structure, structured data, several languages and clear paths to a call or an inquiry.",
+        "lead": "A website that looks good is not enough. It has to load fast, be understood by Google and make it easy to call or ask for a quote.",
+        "forWho": "Businesses that need a new site, or a site that finally works for search",
+        "included": [
+          {
+            "title": "Design and build",
+            "text": "Next.js, React and TypeScript, or WordPress when you need to edit everything yourself."
+          },
+          {
+            "title": "Speed",
+            "text": "Optimised images and fonts and good Core Web Vitals, so the page is there before the visitor leaves."
+          },
+          {
+            "title": "SEO built in",
+            "text": "Clean URLs, metadata, sitemap, structured data and hreflang, ready before launch rather than added later."
+          },
+          {
+            "title": "Paths to an inquiry",
+            "text": "Calls, WhatsApp and forms placed where the visitor already is, on every page."
+          },
+          {
+            "title": "Several languages",
+            "text": "One site for several markets, with each language indexed on its own."
+          },
+          {
+            "title": "Launch and handover",
+            "text": "Redirects from the old site, Search Console set up, and the first weeks watched closely."
+          }
+        ],
+        "process": [
+          "A short call about the business, the customers and what the site has to do.",
+          "Structure and copy: which pages, for which searches.",
+          "Design and build, with a preview link you can check at any time.",
+          "Launch: redirects, Search Console and the first weeks of tracking."
+        ],
+        "faq": [
+          {
+            "q": "Which technology do you use?",
+            "a": "Mostly Next.js and React, which are fast and give full control over SEO. WordPress when the client wants to edit every page alone."
+          },
+          {
+            "q": "How long does a website take?",
+            "a": "It depends on the number of pages and languages. You get the timeline together with the quote, before work starts."
+          },
+          {
+            "q": "Can you rebuild my site without losing rankings?",
+            "a": "Yes. Every old URL is sent to its new page with a permanent redirect, and Search Console is watched after launch."
+          },
+          {
+            "q": "Do you write the content?",
+            "a": "I can write the page copy with search in mind, or work from yours."
+          }
+        ]
+      },
+      "meta-ads": {
+        "name": "Meta Ads",
+        "title": "Meta Ads that bring calls and messages, not likes",
+        "short": "Facebook and Instagram campaigns built for calls, messages and leads, with every euro reported.",
+        "metaTitle": "Meta Ads: Facebook and Instagram campaigns for calls and leads | Faris Zenunović",
+        "metaDescription": "Facebook and Instagram campaigns for businesses, built for calls, messages and leads. Real results: 343 conversations at 0.11 € and 38 calls at 1.12 € each.",
+        "lead": "Likes don’t pay the bills. I build Facebook and Instagram campaigns around one goal, a call, a message or a lead, and report what each one cost.",
+        "forWho": "Businesses that want inquiries now, not in six months",
+        "included": [
+          {
+            "title": "Goal and setup",
+            "text": "One clear goal per campaign, the audience, the budget and the tracking, set up before the first euro is spent."
+          },
+          {
+            "title": "Creatives",
+            "text": "Reels and images made for the feed, with the hook in the first seconds."
+          },
+          {
+            "title": "Campaigns for inquiries",
+            "text": "Calls straight from the ad, Messenger and WhatsApp conversations, or instant forms."
+          },
+          {
+            "title": "Testing",
+            "text": "Several creatives side by side, with the budget moved to the ones that bring results."
+          },
+          {
+            "title": "Reporting",
+            "text": "Spend, results and cost per inquiry, with screenshots from Ads Manager."
+          }
+        ],
+        "process": [
+          "A brief: what you sell, to whom and what a good inquiry looks like.",
+          "Setup: account, tracking, audience and the first creatives.",
+          "Launch and testing in the first weeks, budget moved to what works.",
+          "A monthly report and the plan for the next month."
+        ],
+        "faq": [
+          {
+            "q": "What budget do I need?",
+            "a": "It depends on the market and the goal. The two campaigns on this page spent about 40 € each."
+          },
+          {
+            "q": "Do you make the ads too?",
+            "a": "Yes. Reels and images for the feed are part of the work."
+          },
+          {
+            "q": "Is the ad budget part of your fee?",
+            "a": "No. The budget that goes to Meta is separate from my fee, and you see exactly what was spent."
+          },
+          {
+            "q": "Do you run Google Ads?",
+            "a": "No. For Google I do SEO; for paid social I do Meta."
+          }
+        ]
+      }
+    }
   }
 }

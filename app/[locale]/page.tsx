@@ -7,6 +7,7 @@ import { INDEXABLE, SITE } from "../../lib/entity";
 import HomeHero from "../components/HomeHero";
 import ProofSection from "../components/ProofSection";
 import StatementSection from "../components/StatementSection";
+import ServicesSection from "../components/ServicesSection";
 import PortfolioSection from "../components/PortfolioSection";
 import MetaAdsSection from "../components/MetaAdsSection";
 import ExperienceSection from "../components/ExperienceSection";
@@ -41,6 +42,8 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
       <PortfolioSection />
       {/* 3. The portrait beside what Faris does, and the platforms he has worked with */}
       <StatementSection />
+      {/* 3b. The three services, each linking to its page (id="services") */}
+      <ServicesSection />
       {/* 4. The S-Line and kakolako.org Search Console screens */}
       <ProofSection />
       {/* 5. Meta Ads campaigns and clients (id="ads") */}

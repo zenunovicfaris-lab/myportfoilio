@@ -44,6 +44,9 @@ export default function SiteFooter() {
         </ul>
 
         <nav className="site-footer__end" aria-label={tf("pages")}>
+          <a className="footer-link" href={`/${locale}/usluge`}>
+            {t("nav.services")}
+          </a>
           <a className="footer-link" href={`/${locale}/o-meni`}>
             {t("nav.about")}
           </a>

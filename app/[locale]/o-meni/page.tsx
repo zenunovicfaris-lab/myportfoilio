@@ -37,9 +37,12 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const url = `${SITE}/${locale}/o-meni`;
 
   return {
-    title: isBS
-      ? "Ko je Faris Zenunović? | SEO i Meta Ads specijalista"
-      : "Who is Faris Zenunović? | SEO and Meta Ads specialist",
+    // Absolute: the layout template would append the name a second time.
+    title: {
+      absolute: isBS
+        ? "Ko je Faris Zenunović? | SEO i Meta Ads specijalista"
+        : "Who is Faris Zenunović? | SEO and Meta Ads specialist",
+    },
     description: t("lead"),
     keywords: isBS
       ? ["ko je Faris Zenunović", "Faris Zenunović", "Faris Zenunovic SEO", "SEO specijalist", "ZT Media", "Meta Ads specijalista"]

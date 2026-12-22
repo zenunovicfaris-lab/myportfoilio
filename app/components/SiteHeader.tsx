@@ -28,23 +28,31 @@ export default function SiteHeader() {
   const toggleRef = useRef<HTMLButtonElement>(null);
 
   // Absolute, locale-prefixed hrefs so the links work from every page.
-  const items: NavItem[] = [
-    { key: "projects", href: `/${locale}#projects`, label: t("nav.projects") },
-    { key: "ads", href: `/${locale}#ads`, label: t("nav.ads") },
-    { key: "resume", href: `/${locale}#resume`, label: t("nav.resume") },
-    // Full page, not an anchor: /o-meni is the entity home for the Person node.
-    { key: "about", href: `/${locale}/o-meni`, label: t("nav.about") },
-  ];
+  const services: NavItem = { key: "services", href: `/${locale}/usluge`, label: t("nav.services") };
+  const projects: NavItem = { key: "projects", href: `/${locale}#projects`, label: t("nav.projects") };
+  const ads: NavItem = { key: "ads", href: `/${locale}#ads`, label: t("nav.ads") };
+  const resume: NavItem = { key: "resume", href: `/${locale}#resume`, label: t("nav.resume") };
+  // Full page, not an anchor: /o-meni is the entity home for the Person node.
+  const about: NavItem = { key: "about", href: `/${locale}/o-meni`, label: t("nav.about") };
+  const contact: NavItem = { key: "contact", href: `/${locale}#contact`, label: t("nav.contact") };
+
+  // The open row keeps five links; Meta Ads lives in its service page and the panel.
+  const items: NavItem[] = [services, projects, resume, about, contact];
   const panelItems: NavItem[] = [
     { key: "home", href: `/${locale}`, label: t("homeLink") },
-    ...items,
-    { key: "contact", href: `/${locale}#contact`, label: t("nav.contact") },
+    services,
+    projects,
+    ads,
+    resume,
+    about,
+    contact,
   ];
 
   const isHome = pathname === `/${locale}`;
   const current = (item: NavItem) =>
     (item.key === "home" && isHome) ||
     (item.key === "about" && pathname.endsWith("/o-meni")) ||
+    (item.key === "services" && pathname.includes("/usluge")) ||
     (item.key === "projects" && pathname.includes("/projekti/"))
       ? "page"
       : undefined;
@@ -107,7 +115,7 @@ export default function SiteHeader() {
 
         <nav className={`site-nav${scrolled ? " is-folded" : ""}`} aria-label={t("menu")}>
           <ul className="site-nav__links">
-            {[...items, { key: "contact", href: `/${locale}#contact`, label: t("nav.contact") }].map((item) => (
+            {items.map((item) => (
               <li key={item.key}>
                 <a href={item.href} className="nav-link" aria-current={current(item)}>
                   {item.label}

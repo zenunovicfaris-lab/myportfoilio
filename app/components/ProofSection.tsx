@@ -25,10 +25,10 @@ export default function ProofSection() {
         <figure className="plate">
           <div className="plate__frame" data-kind="product">
             <Image
-              src="/images/s-line-gsc.png"
+              src="/images/s-line-gsc-2026-12.png"
               alt={captions[4] ?? ""}
-              width={1911}
-              height={766}
+              width={1568}
+              height={556}
               quality={90}
               sizes="(min-width: 1440px) 1312px, 100vw"
             />

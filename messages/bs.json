@@ -29,7 +29,7 @@
     "resultsHeading": "Rezultati",
     "resultsIntro": "Nekoliko mjerljivih ishoda iz posljednjih godina.",
     "result1": "eko-box.hr rangiran na prosječnu Google poziciju 2, uz 2.340 klikova i 34.600 impresija, bez plaćenih linkova.",
-    "result2": "Auratherm, proizvođač vanjskih sauna: web sajt sa 490 organskih klikova za tri mjeseca, CTR od 14,9% i prosječnom pozicijom 6.",
+    "result2": "Auratherm, proizvođač vanjskih sauna: web sajt sa 1.180 organskih klikova od aprila 2026, CTR od 14,3% i prosječnom pozicijom 5,8.",
     "result3": "esports.net: doprinos tehničkom SEO-u i content restrukturiranju na sajtu sa preko 43.000 organskih ključnih riječi.",
     "result4": "99bitcoins.com: SEO rad na sadržaju sajta sa domain authority scoreom 51 i preko 76.000 mjesečnih organskih posjeta.",
     "expertiseHeading": "Područja rada",
@@ -50,7 +50,8 @@
       "projects": "Portfolio",
       "resume": "CV",
       "contact": "Kontakt",
-      "ads": "Meta Ads"
+      "ads": "Meta Ads",
+      "services": "Usluge"
     },
     "menu": "Meni",
     "skip": "Preskoči na sadržaj",
@@ -82,7 +83,7 @@
     "projects": [
       {
         "title": "Sajt za auto salon i lokalni SEO – S-Line",
-        "description": "Sajt i lokalni SEO za S-Line, auto salon koji uvozi provjerena polovna vozila. 965 organskih klikova uz prosječnu poziciju 7 u zadnja tri mjeseca.",
+        "description": "Sajt i lokalni SEO za S-Line, auto salon koji uvozi provjerena polovna vozila. 2.140 organskih klikova i 27,8K impresija od pokretanja u maju 2026, uz prosječnu poziciju 6,8.",
         "tags": [
           "Izrada sajta",
           "Lokalni SEO",
@@ -91,12 +92,22 @@
       },
       {
         "title": "Web sajt i SEO – Auratherm",
-        "description": "Web sajt i SEO za Auratherm, proizvođača vanjskih sauna i hot tub kada sa vlastitom proizvodnjom. Sajt je izrađen u Next.js-u, uz prosječnu Google poziciju 6 i CTR od 14,9% u zadnja tri mjeseca.",
+        "description": "Web sajt i SEO za Auratherm, proizvođača vanjskih sauna i hot tub kada sa vlastitom proizvodnjom. Sajt je izrađen u Next.js-u: 1.180 organskih klikova od pokretanja u aprilu 2026, CTR od 14,3% i prosječna Google pozicija 5,8.",
         "tags": [
           "Next.js",
           "React",
           "SEO",
           "Tehnički SEO"
+        ]
+      },
+      {
+        "title": "Web stranica za medicinski proizvod – Cooldown Adria",
+        "description": "Web stranica za Cooldown Adria, generalnog distributera švicarskih hladnih obloga Cool Down za Hrvatsku i Sloveniju. Next.js, 3D animacija primjene, video upute, katalog setova i obrasci za narudžbu i demonstraciju.",
+        "tags": [
+          "Izrada sajta",
+          "Next.js",
+          "3D animacija",
+          "SEO"
         ]
       },
       {
@@ -110,7 +121,7 @@
       },
       {
         "title": "Fudbalski portal – Fudbal365",
-        "description": "Portal o reprezentaciji, domaćem fudbalu, transferima i Ligi prvaka, sa profilima igrača i vodičima. 59K impresija uz prosječnu poziciju 9,5 za tri mjeseca.",
+        "description": "Portal o reprezentaciji, domaćem fudbalu, transferima i Ligi prvaka, sa profilima igrača i vodičima. 228K impresija i 1.020 organskih klikova od jula 2026.",
         "tags": [
           "Content SEO",
           "News SEO",
@@ -119,7 +130,7 @@
       },
       {
         "title": "Sajt i SEO za proizvođača – Alu Line Systems",
-        "description": "Sajt i SEO za proizvođača aluminijskih ograda, kapija i roletni koji radi na više evropskih tržišta. 4,6K impresija i 230 klikova od pokretanja u julu 2026.",
+        "description": "Sajt i SEO za proizvođača aluminijskih ograda, kapija i roletni koji radi na više evropskih tržišta. 31,2K impresija i 802 organska klika od pokretanja u julu 2026.",
         "tags": [
           "Izrada sajta",
           "Lokalni SEO",
@@ -136,12 +147,22 @@
         ]
       },
       {
-        "title": "Aplikacija za pripremu testa – Akademija znanja",
-        "description": "Web aplikacija za kandidate koji se pripremaju za pismeni test MUP-a TK: dnevni izazovi, simulacija ispita, ponavljanje grešaka i praćenje napretka kroz činove i XP. Meta kampanja donijela je 60 razgovora po 0,19 €.",
+        "title": "Aplikacija za pripremu ispita za policajca – Akademija znanja",
+        "description": "Web aplikacija za pripremu pismenog testa za policajca: MUP TK, KS, USK, ZDK, HNK, BPK, Kanton 10, Sudska policija i Policija Brčko distrikta, preko 4.000 pitanja. Put učenja po oblastima, probni ispit, ponavljanje grešaka i praćenje spremnosti. Meta kampanja donijela je 60 razgovora po 0,19 €.",
         "tags": [
           "Web aplikacija",
-          "Gamifikacija",
           "EdTech",
+          "Next.js",
+          "Meta Ads"
+        ]
+      },
+      {
+        "title": "Aplikacija za video reklame – ZT Clips",
+        "description": "Web aplikacija u kojoj mala firma od svojih slika i snimaka s telefona dobije tri gotova videa 9:16 za Facebook i Instagram: skripta, glas na našem jeziku, titlovi, muzika i završna kartica s logom. Svaki video ima drugi početak, za A/B test u Meta oglasima. Pilot uz pozivnicu.",
+        "tags": [
+          "Web aplikacija",
+          "AI",
+          "Video",
           "Meta Ads"
         ]
       },
@@ -183,7 +204,7 @@
         "company": "Individualni klijenti",
         "bullets": [
           "Planiranje i isporuka SEO i web projekata od početka do kraja za klijente iz različitih industrija; izrada sajtova od nule u Next.js, React i TypeScript, te WordPress za lakše zahtjeve.",
-          "Rangiran eko-box.hr na prosječnu Google poziciju 2 (2.340 klikova, 34.600 impresija) bez plaćenih linkova, te web sajt i SEO za Auratherm, proizvođača vanjskih sauna (490 organskih klikova za tri mjeseca, 14,9% CTR, prosječna pozicija 6).",
+          "Rangiran eko-box.hr na prosječnu Google poziciju 2 (2.340 klikova, 34.600 impresija) bez plaćenih linkova, te web sajt i SEO za Auratherm, proizvođača vanjskih sauna (1.180 organskih klikova od aprila 2026, 14,3% CTR, prosječna pozicija 5,8).",
           "Razvoj i optimizacija SEO landing stranica za kakolako.org, poboljšanje pokrivenosti ključnih riječi i CTR-a."
         ],
         "caption": "Google Search Console, kakolako.org: rast organskih klikova nakon on-page SEO i content optimizacije."
@@ -219,7 +240,7 @@
           "Vodim SEO strategiju i kompletne izrade sajtova za klijente agencije u automobilskoj, proizvodnoj i maloprodajnoj industriji.",
           "Vodim Meta Ads (Facebook i Instagram) kampanje za firme iz oblasti ograda, epoxy podova i veleprodaje; najbolja kreativa za Epoxy 387 donijela je 343 razgovora po 0,11 €."
         ],
-        "caption": "Google Search Console, s-line-doo.com: 965 klikova i 10,8K impresija u zadnja tri mjeseca, prosječna pozicija 7."
+        "caption": "Google Search Console, s-line-doo.com: 2.140 klikova i 27,8K impresija od pokretanja u maju 2026, prosječna pozicija 6,8."
       }
     ]
   },
@@ -305,7 +326,7 @@
   "caseStudies": {
     "s-line": {
       "title": "S-Line: sajt za auto salon i lokalni SEO",
-      "metaDescription": "Sajt i lokalni SEO za S-Line, auto salon: 965 organskih klikova, 10,8K impresija i prosječna Google pozicija 7 za tri mjeseca.",
+      "metaDescription": "Sajt i lokalni SEO za S-Line, auto salon: 2.140 organskih klikova, 27,8K impresija i prosječna Google pozicija 6,8 od pokretanja u maju 2026.",
       "client": "S-Line d.o.o.",
       "role": "Izrada sajta i SEO (ZT Media)",
       "period": "2026",
@@ -318,25 +339,26 @@
       ],
       "results": [
         {
-          "value": "965",
+          "value": "2,14K",
           "label": "organskih klikova"
         },
         {
-          "value": "10,8K",
+          "value": "27,8K",
           "label": "impresija"
         },
         {
-          "value": "8,9%",
+          "value": "7,7%",
           "label": "prosječan CTR"
         },
         {
-          "value": "7",
+          "value": "6,8",
           "label": "prosječna pozicija"
         }
       ],
-      "resultsNote": "Google Search Console, zadnja tri mjeseca (jul do oktobar 2026).",
-      "proofCaption": "Google Search Console, s-line-doo.com, zadnja tri mjeseca.",
-      "siteCaption": "Početna stranica S-Line sajta."
+      "resultsNote": "Google Search Console, od pokretanja u maju do decembra 2026.",
+      "proofCaption": "Google Search Console, s-line-doo.com, od pokretanja.",
+      "siteCaption": "Početna stranica S-Line sajta.",
+      "takeaway": "Od pokretanja u maju do decembra 2026. sajt S-Linea donio je 2.140 organskih klikova iz 27,8K impresija na Googleu, s prosječnom pozicijom 6,8."
     },
     "soccer365": {
       "title": "Soccer365: fudbalski portal građen za pretragu",
@@ -371,11 +393,12 @@
       ],
       "resultsNote": "Google Search Console, zadnja tri mjeseca (jul do oktobar 2026). Impresije su krenule skoro od nule u julu.",
       "proofCaption": "Google Search Console, soccer365.news, zadnja tri mjeseca.",
-      "siteCaption": "Sekcija vodiča na Soccer365."
+      "siteCaption": "Sekcija vodiča na Soccer365.",
+      "takeaway": "Krenuvši skoro od nule u julu, Soccer365 je za tri mjeseca dostigao 100K impresija na Googleu i 455 organskih klikova."
     },
     "fudbal365": {
       "title": "Fudbal365: fudbalski portal",
-      "metaDescription": "Fudbal365, fudbalski portal sa rezultatima, transferima i profilima igrača: 59K impresija na Googleu i prosječna pozicija 9,5 za tri mjeseca.",
+      "metaDescription": "Fudbal365, fudbalski portal sa rezultatima, transferima i profilima igrača: 228K impresija na Googleu i 1.020 organskih klikova od jula 2026.",
       "client": "Fudbal365",
       "role": "Izrada sajta i content SEO",
       "period": "2026",
@@ -388,29 +411,30 @@
       ],
       "results": [
         {
-          "value": "59K",
+          "value": "228K",
           "label": "impresija"
         },
         {
-          "value": "400",
+          "value": "1,02K",
           "label": "organskih klikova"
         },
         {
-          "value": "9,5",
+          "value": "10,9",
           "label": "prosječna pozicija"
         },
         {
-          "value": "0,7%",
-          "label": "prosječan CTR"
+          "value": "10,1",
+          "label": "pozicija za „rezultati fudbal“, 27,8K impresija"
         }
       ],
-      "resultsNote": "Google Search Console, zadnja tri mjeseca (jul do oktobar 2026).",
-      "proofCaption": "Google Search Console, fudbal365.com, zadnja tri mjeseca.",
-      "siteCaption": "Početna stranica Fudbal365."
+      "resultsNote": "Google Search Console, od jula do decembra 2026.",
+      "proofCaption": "Google Search Console, fudbal365.com, od jula 2026.",
+      "siteCaption": "Početna stranica Fudbal365.",
+      "takeaway": "Od jula do decembra 2026. Fudbal365 je dostigao 228K impresija na Googleu i 1.020 organskih klikova, s prosječnom pozicijom 10,9."
     },
     "alu-line-systems": {
       "title": "Alu Line Systems: sajt i SEO za proizvođača",
-      "metaDescription": "Sajt i SEO za Alu Line Systems, proizvođača aluminijskih ograda i kapija: 4,6K impresija i 230 klikova od pokretanja u julu 2026.",
+      "metaDescription": "Sajt i SEO za Alu Line Systems, proizvođača aluminijskih ograda i kapija: 31,2K impresija i 802 organska klika od pokretanja u julu 2026.",
       "client": "Alu Line Systems",
       "role": "Izrada sajta i SEO (ZT Media)",
       "period": "2026",
@@ -423,25 +447,26 @@
       ],
       "results": [
         {
-          "value": "4,6K",
+          "value": "31,2K",
           "label": "impresija"
         },
         {
-          "value": "230",
-          "label": "organskih klikova"
+          "value": "802",
+          "label": "organska klika"
         },
         {
-          "value": "5%",
+          "value": "2,6%",
           "label": "prosječan CTR"
         },
         {
-          "value": "20,5",
-          "label": "prosječna pozicija"
+          "value": "7",
+          "label": "pozicija za „aluminijske ograde cijena po metru bih“"
         }
       ],
-      "resultsNote": "Google Search Console, od pokretanja u julu do oktobra 2026. Domen je mlad, pa pozicije još rastu.",
+      "resultsNote": "Google Search Console, od pokretanja u julu do decembra 2026. Domen je mlad, pa pozicije još rastu.",
       "proofCaption": "Google Search Console, alu-line-systems.com, od pokretanja.",
-      "siteCaption": "Početna stranica Alu Line Systems."
+      "siteCaption": "Početna stranica Alu Line Systems.",
+      "takeaway": "Od pokretanja u julu do decembra 2026. sajt Alu Line Systemsa dostigao je 31,2K impresija na Googleu i 802 organska klika, a za upit „aluminijske ograde cijena po metru bih“ stoji na prosječnoj poziciji 7."
     },
     "kakolako": {
       "title": "kakolako.org: SEO landing stranice za startup",
@@ -522,8 +547,8 @@
     "goalLabel": "Cilj"
   },
   "proof": {
-    "heading": "965 klikova za tri mjeseca",
-    "lead": "S-Line, auto salon: sajt i lokalni SEO, prosječna pozicija 7."
+    "heading": "2.140 klikova od pokretanja",
+    "lead": "S-Line, auto salon: sajt i lokalni SEO, prosječna pozicija 6,8."
   },
   "footer": {
     "pages": "Stranice",
@@ -534,5 +559,225 @@
     "seeAll": "Pogledaj sve projekte",
     "pause": "Pauziraj",
     "play": "Pokreni"
+  },
+  "services": {
+    "nav": "Usluge",
+    "breadcrumb": "Usluge",
+    "heading": "Usluge",
+    "metaTitle": "Usluge: SEO, izrada sajtova i Meta Ads | Faris Zenunović",
+    "metaDescription": "SEO, brzi Next.js sajtovi i Meta Ads kampanje za firme širom svijeta. Rad na daljinu, s rezultatima koje možete provjeriti u Search Consoleu i Ads Manageru.",
+    "lead": "Tri stvari koje radim za firme koje žele kupce iz pretrage i društvenih mreža. Na daljinu, s rezultatima koje možete sami provjeriti.",
+    "homeHeading": "Šta radim",
+    "homeLead": "Sajt, posjete iz pretrage i oglasi koji dovode kupce na njega. Jedno od toga ili sve troje.",
+    "forLabel": "Za koga",
+    "formatLabel": "Način rada",
+    "formatValue": "Na daljinu, klijenti širom svijeta",
+    "startLabel": "Prvi korak",
+    "startValue": "Besplatna analiza sajta",
+    "includedHeading": "Šta je uključeno",
+    "processHeading": "Kako radimo",
+    "proofHeading": "Rezultati sa stvarnih projekata",
+    "proofAdsNote": "Rezultati iz Meta Ads Managera, oktobar 2026, po kampanji.",
+    "proofAdsLink": "Pogledaj kampanje",
+    "faqHeading": "Pitanja",
+    "readMore": "Saznaj više",
+    "allServices": "Sve usluge",
+    "serviceLabel": "Usluga",
+    "ctaHeading": "Pošaljite mi svoj sajt",
+    "ctaText": "Pošaljite sajt i šta želite postići. Pogledaću ga i odgovoriti mailom s prvim nalazima.",
+    "ctaButton": "Zatraži besplatnu analizu",
+    "faq": [
+      {
+        "q": "Radite li s klijentima iz inostranstva?",
+        "a": "Da. Sav posao radim na daljinu: mail, video pozivi i zajednički izvještaji, na engleskom ili na našem jeziku."
+      },
+      {
+        "q": "Koliko košta?",
+        "a": "Zavisi od obima: koliki je sajt, koliko tržišta i jezika, i koliko sadržaja treba. Nakon besplatne analize dobijate pisanu ponudu prije nego što posao počne."
+      },
+      {
+        "q": "Kako počinjemo?",
+        "a": "Pošaljite sajt i rečenicu o cilju kroz kontakt formu. Pregledam sajt i odgovorim mailom s prvim nalazima i prijedlogom plana."
+      },
+      {
+        "q": "Mogu li kombinovati usluge?",
+        "a": "Da, i najbolje rade zajedno: sajt spreman za pretragu, pa SEO ili Meta Ads koji dovode ljude na njega."
+      }
+    ],
+    "items": {
+      "seo": {
+        "name": "SEO",
+        "title": "SEO za firme koje žele kupce s Googlea",
+        "short": "Tehnički SEO, sadržaj i strukturirani podaci koji donose klikove s Googlea i vidljivost u AI pretrazi.",
+        "metaTitle": "SEO usluge: tehnički SEO, sadržaj i AI pretraga | Faris Zenunović",
+        "metaDescription": "SEO za firme širom svijeta: tehnička analiza, sadržaj na osnovu stvarne potražnje, strukturirani podaci i vidljivost u AI pretrazi. Studije slučaja s brojkama iz Search Consolea.",
+        "lead": "Kupci pretražuju prije nego što kupe, na Googleu i sve češće u ChatGPT-u i Perplexityju. Brinem se da nađu vaš sajt i da im stranica na koju dođu odgovori na pitanje.",
+        "forWho": "Firme i portali čiji kupci pretražuju prije kupovine",
+        "included": [
+          {
+            "title": "Tehnička analiza",
+            "text": "Indeksiranje, brzina, Core Web Vitals i struktura sajta, provjereni stranicu po stranicu, s popravkama poredanim po važnosti."
+          },
+          {
+            "title": "Istraživanje ključnih riječi i konkurencije",
+            "text": "Šta vaši kupci stvarno pretražuju, koje stranice se danas rangiraju za to i gdje su praznine."
+          },
+          {
+            "title": "Sadržaj i on-page",
+            "text": "Stranice i članci zasnovani na stvarnoj potražnji: naslovi, podnaslovi, interni linkovi i tekst koji odgovara na pitanje."
+          },
+          {
+            "title": "Strukturirani podaci",
+            "text": "Schema markup, da Google i AI asistenti razumiju ko ste, šta nudite i koju stranicu da pokažu."
+          },
+          {
+            "title": "Vidljivost u AI pretrazi",
+            "text": "Jasne stranice koje ChatGPT, Perplexity i Googleovi AI Overviews mogu citirati i linkovati."
+          },
+          {
+            "title": "Mjesečni izvještaj",
+            "text": "Klikovi, impresije i pozicije iz Google Search Consolea, i šta se mijenja sljedeći mjesec."
+          }
+        ],
+        "process": [
+          "Besplatna analiza sajta i tržišta, s prvim nalazima na mail.",
+          "Plan: šta popraviti, šta napisati i kojim redom.",
+          "Sam posao: tehničke popravke, nove stranice i sadržaj.",
+          "Mjesečno praćenje u Search Consoleu i prilagođavanje upitima koji donose posjete."
+        ],
+        "faq": [
+          {
+            "q": "Za koliko vremena SEO daje rezultate?",
+            "a": "Impresije obično krenu nekoliko sedmica nakon što se popravke i nove stranice indeksiraju; stabilan promet traje mjesecima. Soccer365 je za tri mjeseca otišao od skoro nula na 100K impresija."
+          },
+          {
+            "q": "Radite li SEO za sajt na engleskom ili na više jezika?",
+            "a": "Da. Soccer365 je sajt na engleskom, a Alu Line Systems cilja više evropskih tržišta. Istraživanje se radi za svako tržište i jezik posebno."
+          },
+          {
+            "q": "Pravite li i sajt?",
+            "a": "Da, kada je sam sajt ono što koči SEO. Pogledajte izradu sajtova."
+          },
+          {
+            "q": "Šta vam treba od mene za početak?",
+            "a": "Pristup Google Search Consoleu, i pristup sajtu ili osobi koja ga održava."
+          }
+        ]
+      },
+      "web-development": {
+        "name": "Izrada sajtova",
+        "title": "Brzi sajtovi napravljeni da se rangiraju i donose upite",
+        "short": "Next.js sajtovi koji se brzo učitavaju, spremni su za pretragu od prvog dana i pretvaraju posjetioce u pozive i upite.",
+        "metaTitle": "Izrada sajtova: brzi Next.js sajtovi spremni za SEO | Faris Zenunović",
+        "metaDescription": "Brzi Next.js sajtovi za firme širom svijeta, sa SEO-om od prvog dana: čista struktura, strukturirani podaci, više jezika i jasan put do poziva ili upita.",
+        "lead": "Nije dovoljno da sajt lijepo izgleda. Mora se brzo učitati, Google ga mora razumjeti i posjetiocu mora biti lako da pozove ili zatraži ponudu.",
+        "forWho": "Firme kojima treba novi sajt, ili sajt koji konačno radi za pretragu",
+        "included": [
+          {
+            "title": "Dizajn i izrada",
+            "text": "Next.js, React i TypeScript, ili WordPress kada sve želite uređivati sami."
+          },
+          {
+            "title": "Brzina",
+            "text": "Optimizovane slike i fontovi i dobri Core Web Vitals, da stranica bude tu prije nego posjetilac ode."
+          },
+          {
+            "title": "SEO od početka",
+            "text": "Čisti URL-ovi, metapodaci, sitemap, strukturirani podaci i hreflang, spremni prije pokretanja, a ne dodani kasnije."
+          },
+          {
+            "title": "Put do upita",
+            "text": "Pozivi, WhatsApp i forme tamo gdje posjetilac već jeste, na svakoj stranici."
+          },
+          {
+            "title": "Više jezika",
+            "text": "Jedan sajt za više tržišta, sa svakim jezikom indeksiranim posebno."
+          },
+          {
+            "title": "Pokretanje i predaja",
+            "text": "Preusmjerenja sa starog sajta, postavljen Search Console i pažljivo praćene prve sedmice."
+          }
+        ],
+        "process": [
+          "Kratak razgovor o firmi, kupcima i tome šta sajt treba da radi.",
+          "Struktura i tekstovi: koje stranice, za koje pretrage.",
+          "Dizajn i izrada, s linkom za pregled koji možete otvoriti bilo kada.",
+          "Pokretanje: preusmjerenja, Search Console i prve sedmice praćenja."
+        ],
+        "faq": [
+          {
+            "q": "Koju tehnologiju koristite?",
+            "a": "Najčešće Next.js i React, koji su brzi i daju punu kontrolu nad SEO-om. WordPress kada klijent želi sam uređivati svaku stranicu."
+          },
+          {
+            "q": "Koliko traje izrada sajta?",
+            "a": "Zavisi od broja stranica i jezika. Rok dobijate zajedno s ponudom, prije nego što posao počne."
+          },
+          {
+            "q": "Možete li prepraviti moj sajt bez gubitka pozicija?",
+            "a": "Da. Svaki stari URL se trajnim preusmjerenjem šalje na novu stranicu, a Search Console se prati nakon pokretanja."
+          },
+          {
+            "q": "Pišete li vi tekstove?",
+            "a": "Mogu napisati tekstove za stranice s pretragom na umu, ili raditi s vašim."
+          }
+        ]
+      },
+      "meta-ads": {
+        "name": "Meta Ads",
+        "title": "Meta Ads koji donose pozive i poruke, a ne lajkove",
+        "short": "Facebook i Instagram kampanje za pozive, poruke i upite, sa svakim eurom prikazanim u izvještaju.",
+        "metaTitle": "Meta Ads: Facebook i Instagram kampanje za pozive i upite | Faris Zenunović",
+        "metaDescription": "Facebook i Instagram kampanje za firme, napravljene za pozive, poruke i upite. Stvarni rezultati: 343 razgovora po 0,11 € i 38 poziva po 1,12 €.",
+        "lead": "Lajkovi ne plaćaju račune. Pravim Facebook i Instagram kampanje oko jednog cilja, poziva, poruke ili upita, i prikazujem koliko je svaki koštao.",
+        "forWho": "Firme koje žele upite sada, a ne za šest mjeseci",
+        "included": [
+          {
+            "title": "Cilj i postavka",
+            "text": "Jedan jasan cilj po kampanji, publika, budžet i praćenje, postavljeni prije prvog potrošenog eura."
+          },
+          {
+            "title": "Kreative",
+            "text": "Reelovi i slike za feed, s hookom u prvim sekundama."
+          },
+          {
+            "title": "Kampanje za upite",
+            "text": "Pozivi direktno iz oglasa, razgovori na Messengeru i WhatsAppu, ili instant forme."
+          },
+          {
+            "title": "Testiranje",
+            "text": "Više kreativa jedna pored druge, s budžetom prebačenim na one koje donose rezultat."
+          },
+          {
+            "title": "Izvještaj",
+            "text": "Potrošnja, rezultati i cijena po upitu, sa screenshotovima iz Ads Managera."
+          }
+        ],
+        "process": [
+          "Brief: šta prodajete, kome i kako izgleda dobar upit.",
+          "Postavka: nalog, praćenje, publika i prve kreative.",
+          "Pokretanje i testiranje u prvim sedmicama, budžet ide na ono što radi.",
+          "Mjesečni izvještaj i plan za sljedeći mjesec."
+        ],
+        "faq": [
+          {
+            "q": "Koliki budžet mi treba?",
+            "a": "Zavisi od tržišta i cilja. Dvije kampanje na ovoj stranici potrošile su oko 40 € svaka."
+          },
+          {
+            "q": "Pravite li i oglase?",
+            "a": "Da. Reelovi i slike za feed su dio posla."
+          },
+          {
+            "q": "Je li budžet za oglase dio vaše cijene?",
+            "a": "Ne. Budžet koji ide Meti je odvojen od moje cijene, i vidite tačno koliko je potrošeno."
+          },
+          {
+            "q": "Radite li Google Ads?",
+            "a": "Ne. Za Google radim SEO, a za plaćene društvene mreže Metu."
+          }
+        ]
+      }
+    }
   }
 }

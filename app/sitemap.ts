@@ -2,15 +2,17 @@ import type { MetadataRoute } from "next";
 
 import { SITE } from "../lib/entity";
 import { CASE_STUDY_SLUGS } from "../lib/projects";
+import { SERVICE_SLUGS } from "../lib/services";
 
 /**
  * Bump a route's date when its content actually changes. A lastModified that
  * moves on every build (new Date()) tells Google nothing, so it gets ignored.
  */
 const UPDATED = {
-  home: "2026-11-29",
+  home: "2026-12-16",
   about: "2026-11-29",
-  caseStudies: "2026-10-06",
+  services: "2026-12-16",
+  caseStudies: "2026-12-22",
 };
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -20,6 +22,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const routes = [
     { path: "",         priority: 1.0,  changeFrequency: "monthly" as const, updated: UPDATED.home },
     { path: "/o-meni",  priority: 0.95, changeFrequency: "monthly" as const, updated: UPDATED.about },
+    { path: "/usluge",  priority: 0.9,  changeFrequency: "monthly" as const, updated: UPDATED.services },
+    ...SERVICE_SLUGS.map((slug) => ({
+      path: `/usluge/${slug}`,
+      priority: 0.9,
+      changeFrequency: "monthly" as const,
+      updated: UPDATED.services,
+    })),
     ...CASE_STUDY_SLUGS.map((slug) => ({
       path: `/projekti/${slug}`,
       priority: 0.7,

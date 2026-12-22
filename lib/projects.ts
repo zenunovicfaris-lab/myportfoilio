@@ -25,7 +25,7 @@ export const PROJECTS: Project[] = [
   {
     id: 1, slug: "s-line",
     image: { src: "/images/s-line-homepage.png", w: 1892, h: 945 },
-    gsc:   { src: "/images/s-line-gsc.png",      w: 1911, h: 766 },
+    gsc:   { src: "/images/s-line-gsc-2026-12.png", w: 1568, h: 556 },
     link: "https://www.s-line-doo.com/", newTab: true, nofollow: false,
   },
   {
@@ -34,6 +34,12 @@ export const PROJECTS: Project[] = [
     image: { src: "/images/auratherm-website.jpg", w: 1200, h: 596 },
     gsc: null,
     link: "https://www.auratherm.ba/", newTab: true, nofollow: false,
+  },
+  {
+    id: 9, slug: null,
+    image: { src: "/images/cooldown-adria-website.png", w: 1900, h: 945 },
+    gsc: null,
+    link: "https://cooldownadria.com/", newTab: true, nofollow: false,
   },
   {
     id: 3, slug: "soccer365",
@@ -61,9 +67,16 @@ export const PROJECTS: Project[] = [
   },
   {
     id: 7, slug: null,
-    image: { src: "/images/akademija-znanja-priprema-test-mup-tk.png", w: 1896, h: 945 },
+    image: { src: "/images/akademija-znanja-priprema-ispit-za-policajca.png", w: 1900, h: 945 },
     gsc: null,
     link: "https://police-eight-bay.vercel.app/", newTab: true, nofollow: false,
+  },
+  {
+    // Invite-only pilot: no public link, the card shows the app screen only.
+    id: 10, slug: null,
+    image: { src: "/images/zt-clips-aplikacija-video-reklame.png", w: 1440, h: 900 },
+    gsc: null,
+    link: null, newTab: false, nofollow: false,
   },
   {
     id: 8, slug: "kakolako",
@@ -94,6 +107,8 @@ export type CaseStudyMsg = {
   results: { value: string; label: string }[];
   resultsNote: string;
   proofCaption: string;
+  /** One sentence with the main figures, written to be quoted on its own. */
+  takeaway?: string;
   /** Caption for the site screenshot; omitted when the card image is the GSC shot itself. */
   siteCaption?: string;
 };
