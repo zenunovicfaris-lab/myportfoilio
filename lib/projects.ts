@@ -32,7 +32,7 @@ export const PROJECTS: Project[] = [
     // No case study page, at the client's request: the card links straight to their site.
     id: 2, slug: null,
     image: { src: "/images/auratherm-website.jpg", w: 1200, h: 596 },
-    gsc: null,
+    gsc:   { src: "/images/auratherm-gsc-2026-12.png", w: 1568, h: 556 },
     link: "https://www.auratherm.ba/", newTab: true, nofollow: false,
   },
   {
@@ -50,13 +50,13 @@ export const PROJECTS: Project[] = [
   {
     id: 4, slug: "fudbal365",
     image: { src: "/images/fudbal365-homepage.png", w: 1901, h: 940 },
-    gsc:   { src: "/images/fudbal365-gsc.png",      w: 1915, h: 748 },
+    gsc:   { src: "/images/fudbal365-gsc-2026-12.png", w: 1568, h: 556 },
     link: "https://www.fudbal365.com/", newTab: true, nofollow: false,
   },
   {
     id: 5, slug: "alu-line-systems",
     image: { src: "/images/alu-line-systems-homepage.png", w: 1902, h: 944 },
-    gsc:   { src: "/images/alu-line-systems-gsc.png",      w: 1905, h: 678 },
+    gsc:   { src: "/images/alu-line-systems-gsc-2026-12.png", w: 1568, h: 556 },
     link: "https://www.alu-line-systems.com/", newTab: true, nofollow: false,
   },
   {

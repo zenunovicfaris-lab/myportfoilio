@@ -29,7 +29,7 @@
     "resultsHeading": "Rezultati",
     "resultsIntro": "Nekoliko mjerljivih ishoda iz posljednjih godina.",
     "result1": "eko-box.hr rangiran na prosječnu Google poziciju 2, uz 2.340 klikova i 34.600 impresija, bez plaćenih linkova.",
-    "result2": "Auratherm, proizvođač vanjskih sauna: web sajt sa 1.180 organskih klikova od aprila 2026, CTR od 14,3% i prosječnom pozicijom 5,8.",
+    "result2": "Auratherm, proizvođač vanjskih sauna: web sajt sa 1.180 organskih klikova od aprila 2026, CTR od 14,2% i prosječnom pozicijom 5,8.",
     "result3": "esports.net: doprinos tehničkom SEO-u i content restrukturiranju na sajtu sa preko 43.000 organskih ključnih riječi.",
     "result4": "99bitcoins.com: SEO rad na sadržaju sajta sa domain authority scoreom 51 i preko 76.000 mjesečnih organskih posjeta.",
     "expertiseHeading": "Područja rada",
@@ -83,7 +83,7 @@
     "projects": [
       {
         "title": "Sajt za auto salon i lokalni SEO – S-Line",
-        "description": "Sajt i lokalni SEO za S-Line, auto salon koji uvozi provjerena polovna vozila. 2.140 organskih klikova i 27,8K impresija od pokretanja u maju 2026, uz prosječnu poziciju 6,8.",
+        "description": "Sajt i lokalni SEO za S-Line, auto salon koji uvozi provjerena polovna vozila. 2.160 organskih klikova i 28,2K impresija od pokretanja u maju 2026, uz prosječnu poziciju 6,8.",
         "tags": [
           "Izrada sajta",
           "Lokalni SEO",
@@ -92,7 +92,7 @@
       },
       {
         "title": "Web sajt i SEO – Auratherm",
-        "description": "Web sajt i SEO za Auratherm, proizvođača vanjskih sauna i hot tub kada sa vlastitom proizvodnjom. Sajt je izrađen u Next.js-u: 1.180 organskih klikova od pokretanja u aprilu 2026, CTR od 14,3% i prosječna Google pozicija 5,8.",
+        "description": "Web sajt i SEO za Auratherm, proizvođača vanjskih sauna i hot tub kada sa vlastitom proizvodnjom. Sajt je izrađen u Next.js-u: 1.180 organskih klikova od pokretanja u aprilu 2026, CTR od 14,2% i prosječna Google pozicija 5,8.",
         "tags": [
           "Next.js",
           "React",
@@ -121,7 +121,7 @@
       },
       {
         "title": "Fudbalski portal – Fudbal365",
-        "description": "Portal o reprezentaciji, domaćem fudbalu, transferima i Ligi prvaka, sa profilima igrača i vodičima. 228K impresija i 1.020 organskih klikova od jula 2026.",
+        "description": "Portal o reprezentaciji, domaćem fudbalu, transferima i Ligi prvaka, sa profilima igrača i vodičima. 230K impresija i 1.020 organskih klikova od jula 2026.",
         "tags": [
           "Content SEO",
           "News SEO",
@@ -130,7 +130,7 @@
       },
       {
         "title": "Sajt i SEO za proizvođača – Alu Line Systems",
-        "description": "Sajt i SEO za proizvođača aluminijskih ograda, kapija i roletni koji radi na više evropskih tržišta. 31,2K impresija i 802 organska klika od pokretanja u julu 2026.",
+        "description": "Sajt i SEO za proizvođača aluminijskih ograda, kapija i roletni koji radi na više evropskih tržišta. 32,1K impresija i 814 organskih klikova od pokretanja u julu 2026.",
         "tags": [
           "Izrada sajta",
           "Lokalni SEO",
@@ -223,7 +223,7 @@
         "company": "Individualni klijenti",
         "bullets": [
           "Planiranje i isporuka SEO i web projekata od početka do kraja za klijente iz različitih industrija; izrada sajtova od nule u Next.js, React i TypeScript, te WordPress za lakše zahtjeve.",
-          "Rangiran eko-box.hr na prosječnu Google poziciju 2 (2.340 klikova, 34.600 impresija) bez plaćenih linkova, te web sajt i SEO za Auratherm, proizvođača vanjskih sauna (1.180 organskih klikova od aprila 2026, 14,3% CTR, prosječna pozicija 5,8).",
+          "Rangiran eko-box.hr na prosječnu Google poziciju 2 (2.340 klikova, 34.600 impresija) bez plaćenih linkova, te web sajt i SEO za Auratherm, proizvođača vanjskih sauna (1.180 organskih klikova od aprila 2026, 14,2% CTR, prosječna pozicija 5,8).",
           "Razvoj i optimizacija SEO landing stranica za kakolako.org, poboljšanje pokrivenosti ključnih riječi i CTR-a."
         ],
         "caption": "Google Search Console, kakolako.org: rast organskih klikova nakon on-page SEO i content optimizacije."
@@ -259,7 +259,7 @@
           "Vodim SEO strategiju i kompletne izrade sajtova za klijente agencije u automobilskoj, proizvodnoj i maloprodajnoj industriji.",
           "Vodim Meta Ads (Facebook i Instagram) kampanje za firme iz oblasti ograda, epoxy podova i veleprodaje; najbolja kreativa za Epoxy 387 donijela je 343 razgovora po 0,11 €."
         ],
-        "caption": "Google Search Console, s-line-doo.com: 2.140 klikova i 27,8K impresija od pokretanja u maju 2026, prosječna pozicija 6,8."
+        "caption": "Google Search Console, s-line-doo.com: 2.160 klikova i 28,2K impresija od pokretanja u maju 2026, prosječna pozicija 6,8."
       }
     ]
   },
@@ -345,7 +345,7 @@
   "caseStudies": {
     "s-line": {
       "title": "S-Line: sajt za auto salon i lokalni SEO",
-      "metaDescription": "Sajt i lokalni SEO za S-Line, auto salon: 2.140 organskih klikova, 27,8K impresija i prosječna Google pozicija 6,8 od pokretanja u maju 2026.",
+      "metaDescription": "Sajt i lokalni SEO za S-Line, auto salon: 2.160 organskih klikova, 28,2K impresija i prosječna Google pozicija 6,8 od pokretanja u maju 2026.",
       "client": "S-Line d.o.o.",
       "role": "Izrada sajta i SEO (ZT Media)",
       "period": "2026",
@@ -358,15 +358,15 @@
       ],
       "results": [
         {
-          "value": "2,14K",
+          "value": "2,16K",
           "label": "organskih klikova"
         },
         {
-          "value": "27,8K",
+          "value": "28,2K",
           "label": "impresija"
         },
         {
-          "value": "7,7%",
+          "value": "7,6%",
           "label": "prosječan CTR"
         },
         {
@@ -377,7 +377,7 @@
       "resultsNote": "Google Search Console, od pokretanja u maju do decembra 2026.",
       "proofCaption": "Google Search Console, s-line-doo.com, od pokretanja.",
       "siteCaption": "Početna stranica S-Line sajta.",
-      "takeaway": "Od pokretanja u maju do decembra 2026. sajt S-Linea donio je 2.140 organskih klikova iz 27,8K impresija na Googleu, s prosječnom pozicijom 6,8."
+      "takeaway": "Od pokretanja u maju do decembra 2026. sajt S-Linea donio je 2.160 organskih klikova iz 28,2K impresija na Googleu, s prosječnom pozicijom 6,8."
     },
     "soccer365": {
       "title": "Soccer365: fudbalski portal građen za pretragu",
@@ -417,7 +417,7 @@
     },
     "fudbal365": {
       "title": "Fudbal365: fudbalski portal",
-      "metaDescription": "Fudbal365, fudbalski portal sa rezultatima, transferima i profilima igrača: 228K impresija na Googleu i 1.020 organskih klikova od jula 2026.",
+      "metaDescription": "Fudbal365, fudbalski portal sa rezultatima, transferima i profilima igrača: 230K impresija na Googleu i 1.020 organskih klikova od jula 2026.",
       "client": "Fudbal365",
       "role": "Izrada sajta i content SEO",
       "period": "2026",
@@ -430,7 +430,7 @@
       ],
       "results": [
         {
-          "value": "228K",
+          "value": "230K",
           "label": "impresija"
         },
         {
@@ -438,7 +438,7 @@
           "label": "organskih klikova"
         },
         {
-          "value": "10,9",
+          "value": "11",
           "label": "prosječna pozicija"
         },
         {
@@ -449,11 +449,11 @@
       "resultsNote": "Google Search Console, od jula do decembra 2026.",
       "proofCaption": "Google Search Console, fudbal365.com, od jula 2026.",
       "siteCaption": "Početna stranica Fudbal365.",
-      "takeaway": "Od jula do decembra 2026. Fudbal365 je dostigao 228K impresija na Googleu i 1.020 organskih klikova, s prosječnom pozicijom 10,9."
+      "takeaway": "Od jula do decembra 2026. Fudbal365 je dostigao 230K impresija na Googleu i 1.020 organskih klikova, s prosječnom pozicijom 11."
     },
     "alu-line-systems": {
       "title": "Alu Line Systems: sajt i SEO za proizvođača",
-      "metaDescription": "Sajt i SEO za Alu Line Systems, proizvođača aluminijskih ograda i kapija: 31,2K impresija i 802 organska klika od pokretanja u julu 2026.",
+      "metaDescription": "Sajt i SEO za Alu Line Systems, proizvođača aluminijskih ograda i kapija: 32,1K impresija i 814 organskih klikova od pokretanja u julu 2026.",
       "client": "Alu Line Systems",
       "role": "Izrada sajta i SEO (ZT Media)",
       "period": "2026",
@@ -466,15 +466,15 @@
       ],
       "results": [
         {
-          "value": "31,2K",
+          "value": "32,1K",
           "label": "impresija"
         },
         {
-          "value": "802",
-          "label": "organska klika"
+          "value": "814",
+          "label": "organskih klikova"
         },
         {
-          "value": "2,6%",
+          "value": "2,5%",
           "label": "prosječan CTR"
         },
         {
@@ -485,7 +485,7 @@
       "resultsNote": "Google Search Console, od pokretanja u julu do decembra 2026. Domen je mlad, pa pozicije još rastu.",
       "proofCaption": "Google Search Console, alu-line-systems.com, od pokretanja.",
       "siteCaption": "Početna stranica Alu Line Systems.",
-      "takeaway": "Od pokretanja u julu do decembra 2026. sajt Alu Line Systemsa dostigao je 31,2K impresija na Googleu i 802 organska klika, a za upit „aluminijske ograde cijena po metru bih“ stoji na prosječnoj poziciji 7."
+      "takeaway": "Od pokretanja u julu do decembra 2026. sajt Alu Line Systemsa dostigao je 32,1K impresija na Googleu i 814 organskih klikova, a za upit „aluminijske ograde cijena po metru bih“ stoji na prosječnoj poziciji 7."
     },
     "kakolako": {
       "title": "kakolako.org: SEO landing stranice za startup",
@@ -566,7 +566,7 @@
     "goalLabel": "Cilj"
   },
   "proof": {
-    "heading": "2.140 klikova od pokretanja",
+    "heading": "2.160 klikova od pokretanja",
     "lead": "S-Line, auto salon: sajt i lokalni SEO, prosječna pozicija 6,8."
   },
   "footer": {

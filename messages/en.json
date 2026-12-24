@@ -29,7 +29,7 @@
     "resultsHeading": "Results",
     "resultsIntro": "A few measurable outcomes from recent years.",
     "result1": "Ranked eko-box.hr to an average Google position of 2, with 2,340 clicks and 34,600 impressions and no paid links.",
-    "result2": "Auratherm, an outdoor sauna manufacturer: a website with 1,180 organic clicks since April 2026, a 14.3% CTR and an average position of 5.8.",
+    "result2": "Auratherm, an outdoor sauna manufacturer: a website with 1,180 organic clicks since April 2026, a 14.2% CTR and an average position of 5.8.",
     "result3": "esports.net: contributed technical SEO and content restructuring on a site with over 43,000 organic keywords.",
     "result4": "99bitcoins.com: SEO content work on a site with a domain authority score of 51 and over 76,000 monthly organic visits.",
     "expertiseHeading": "Areas of work",
@@ -83,7 +83,7 @@
     "projects": [
       {
         "title": "Car Dealer Website & Local SEO – S-Line",
-        "description": "Website and local SEO for S-Line, a used-car importer and dealership. 2,140 organic clicks and 27.8K impressions since launch in May 2026, at an average position of 6.8.",
+        "description": "Website and local SEO for S-Line, a used-car importer and dealership. 2,160 organic clicks and 28.2K impressions since launch in May 2026, at an average position of 6.8.",
         "tags": [
           "Web Development",
           "Local SEO",
@@ -92,7 +92,7 @@
       },
       {
         "title": "Website & SEO – Auratherm",
-        "description": "Website and SEO for Auratherm, a manufacturer of outdoor saunas and hot tubs with its own production. Built in Next.js: 1,180 organic clicks since launch in April 2026, a 14.3% CTR and an average Google position of 5.8.",
+        "description": "Website and SEO for Auratherm, a manufacturer of outdoor saunas and hot tubs with its own production. Built in Next.js: 1,180 organic clicks since launch in April 2026, a 14.2% CTR and an average Google position of 5.8.",
         "tags": [
           "Next.js",
           "React",
@@ -121,7 +121,7 @@
       },
       {
         "title": "Football Portal – Fudbal365",
-        "description": "Football portal covering the national team, domestic football, transfers and the Champions League, with player profiles and guides. 228K impressions and 1,020 organic clicks since July 2026.",
+        "description": "Football portal covering the national team, domestic football, transfers and the Champions League, with player profiles and guides. 230K impressions and 1,020 organic clicks since July 2026.",
         "tags": [
           "Content SEO",
           "News SEO",
@@ -130,7 +130,7 @@
       },
       {
         "title": "Manufacturer Website & SEO – Alu Line Systems",
-        "description": "Website and SEO for an aluminium fence, gate and shutter manufacturer working across several European markets. 31.2K impressions and 802 organic clicks since launch in July 2026.",
+        "description": "Website and SEO for an aluminium fence, gate and shutter manufacturer working across several European markets. 32.1K impressions and 814 organic clicks since launch in July 2026.",
         "tags": [
           "Web Development",
           "Local SEO",
@@ -223,7 +223,7 @@
         "company": "Independent Clients",
         "bullets": [
           "Planned and delivered SEO and web projects end to end for clients across industries, building sites from scratch in Next.js, React, and TypeScript plus WordPress for lighter requirements.",
-          "Ranked eko-box.hr to an average Google position of 2 (2,340 clicks, 34,600 impressions) with no paid links, and delivered the website and SEO for Auratherm, an outdoor sauna manufacturer (1,180 organic clicks since April 2026, a 14.3% CTR, average position 5.8).",
+          "Ranked eko-box.hr to an average Google position of 2 (2,340 clicks, 34,600 impressions) with no paid links, and delivered the website and SEO for Auratherm, an outdoor sauna manufacturer (1,180 organic clicks since April 2026, a 14.2% CTR, average position 5.8).",
           "Developed and optimized SEO landing pages for kakolako.org, improving keyword coverage and click-through rates."
         ],
         "caption": "Google Search Console, kakolako.org: organic click growth following on-page SEO and content optimization."
@@ -259,7 +259,7 @@
           "Lead SEO strategy and full website builds for agency clients across automotive, manufacturing, and retail.",
           "Run Meta Ads (Facebook and Instagram) campaigns for businesses in fencing, epoxy flooring and wholesale; the best Epoxy 387 creative brought 343 conversations at 0.11 € each."
         ],
-        "caption": "Google Search Console, s-line-doo.com: 2,140 clicks and 27.8K impressions since launch in May 2026, average position 6.8."
+        "caption": "Google Search Console, s-line-doo.com: 2,160 clicks and 28.2K impressions since launch in May 2026, average position 6.8."
       }
     ]
   },
@@ -345,7 +345,7 @@
   "caseStudies": {
     "s-line": {
       "title": "S-Line: car dealer website and local SEO",
-      "metaDescription": "Website and local SEO for S-Line, a used-car dealership: 2,140 organic clicks, 27.8K impressions and an average Google position of 6.8 since launch in May 2026.",
+      "metaDescription": "Website and local SEO for S-Line, a used-car dealership: 2,160 organic clicks, 28.2K impressions and an average Google position of 6.8 since launch in May 2026.",
       "client": "S-Line d.o.o.",
       "role": "Web development & SEO (ZT Media)",
       "period": "2026",
@@ -358,15 +358,15 @@
       ],
       "results": [
         {
-          "value": "2.14K",
+          "value": "2.16K",
           "label": "organic clicks"
         },
         {
-          "value": "27.8K",
+          "value": "28.2K",
           "label": "impressions"
         },
         {
-          "value": "7.7%",
+          "value": "7.6%",
           "label": "average CTR"
         },
         {
@@ -377,7 +377,7 @@
       "resultsNote": "Google Search Console, from launch in May to December 2026.",
       "proofCaption": "Google Search Console, s-line-doo.com, since launch.",
       "siteCaption": "S-Line homepage.",
-      "takeaway": "From launch in May to December 2026 the S-Line site brought 2,140 organic clicks from 27.8K Google impressions, at an average position of 6.8."
+      "takeaway": "From launch in May to December 2026 the S-Line site brought 2,160 organic clicks from 28.2K Google impressions, at an average position of 6.8."
     },
     "soccer365": {
       "title": "Soccer365: football publisher built for search",
@@ -417,7 +417,7 @@
     },
     "fudbal365": {
       "title": "Fudbal365: football portal",
-      "metaDescription": "Fudbal365, a football portal with results, transfers and player profiles: 228K Google impressions and 1,020 organic clicks since July 2026.",
+      "metaDescription": "Fudbal365, a football portal with results, transfers and player profiles: 230K Google impressions and 1,020 organic clicks since July 2026.",
       "client": "Fudbal365",
       "role": "Web development & content SEO",
       "period": "2026",
@@ -430,7 +430,7 @@
       ],
       "results": [
         {
-          "value": "228K",
+          "value": "230K",
           "label": "impressions"
         },
         {
@@ -438,7 +438,7 @@
           "label": "organic clicks"
         },
         {
-          "value": "10.9",
+          "value": "11",
           "label": "average position"
         },
         {
@@ -449,11 +449,11 @@
       "resultsNote": "Google Search Console, July to December 2026.",
       "proofCaption": "Google Search Console, fudbal365.com, since July 2026.",
       "siteCaption": "Fudbal365 homepage.",
-      "takeaway": "From July to December 2026 Fudbal365 reached 228K Google impressions and 1,020 organic clicks, at an average position of 10.9."
+      "takeaway": "From July to December 2026 Fudbal365 reached 230K Google impressions and 1,020 organic clicks, at an average position of 11."
     },
     "alu-line-systems": {
       "title": "Alu Line Systems: manufacturer website and SEO",
-      "metaDescription": "Website and SEO for Alu Line Systems, an aluminium fence and gate manufacturer: 31.2K impressions and 802 organic clicks since launch in July 2026.",
+      "metaDescription": "Website and SEO for Alu Line Systems, an aluminium fence and gate manufacturer: 32.1K impressions and 814 organic clicks since launch in July 2026.",
       "client": "Alu Line Systems",
       "role": "Web development & SEO (ZT Media)",
       "period": "2026",
@@ -466,15 +466,15 @@
       ],
       "results": [
         {
-          "value": "31.2K",
+          "value": "32.1K",
           "label": "impressions"
         },
         {
-          "value": "802",
+          "value": "814",
           "label": "organic clicks"
         },
         {
-          "value": "2.6%",
+          "value": "2.5%",
           "label": "average CTR"
         },
         {
@@ -485,7 +485,7 @@
       "resultsNote": "Google Search Console, from launch in July to December 2026. The domain is young, so positions are still climbing.",
       "proofCaption": "Google Search Console, alu-line-systems.com, since launch.",
       "siteCaption": "Alu Line Systems homepage.",
-      "takeaway": "From launch in July to December 2026 the Alu Line Systems site reached 31.2K Google impressions and 802 organic clicks, and it holds an average position of 7 for “aluminijske ograde cijena po metru bih”."
+      "takeaway": "From launch in July to December 2026 the Alu Line Systems site reached 32.1K Google impressions and 814 organic clicks, and it holds an average position of 7 for “aluminijske ograde cijena po metru bih”."
     },
     "kakolako": {
       "title": "kakolako.org: startup SEO landing pages",
@@ -566,7 +566,7 @@
     "goalLabel": "Goal"
   },
   "proof": {
-    "heading": "2,140 clicks since launch",
+    "heading": "2,160 clicks since launch",
     "lead": "S-Line, a car dealer: website and local SEO, average position 6.8."
   },
   "footer": {
