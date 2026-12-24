@@ -542,26 +542,64 @@
         "caption": "Meta Ads Manager, Epoxy 387, messaging campaign, October 2026."
       },
       "vorbild": {
-        "goal": "Calls",
-        "summary": "Reels campaign for an aluminium supplies wholesaler, built so buyers call straight from the ad.",
+        "goal": "Messages",
+        "summary": "Reels campaign for fences across Bosnia and Herzegovina, built so buyers message straight from the ad.",
         "metrics": [
           {
-            "value": "38",
-            "label": "calls placed"
+            "value": "118",
+            "label": "conversations started"
           },
           {
-            "value": "1.12 €",
-            "label": "per call"
+            "value": "0.52 €",
+            "label": "per conversation"
           },
           {
-            "value": "42.39 €",
+            "value": "61.80 €",
             "label": "total spend"
           }
         ],
-        "caption": "Meta Ads Manager, Vorbild, call campaign, October 2026."
+        "caption": "Meta Ads Manager, Vorbild, messaging campaign, November 2026."
+      },
+      "beganovic": {
+        "goal": "Calls",
+        "summary": "Campaign for roller shutters across Bosnia and Herzegovina, built so buyers call straight from the ad.",
+        "metrics": [
+          {
+            "value": "21",
+            "label": "calls"
+          },
+          {
+            "value": "1.51 €",
+            "label": "per call"
+          },
+          {
+            "value": "31.79 €",
+            "label": "total spend"
+          }
+        ],
+        "caption": "Meta Ads Manager, Ograde Beganović, call campaign, November 2026."
+      },
+      "fimus": {
+        "goal": "Messages",
+        "summary": "Messenger campaign for a bag and wallet wholesaler, built so shops message for an offer.",
+        "metrics": [
+          {
+            "value": "65",
+            "label": "conversations started"
+          },
+          {
+            "value": "0.69 €",
+            "label": "per conversation"
+          },
+          {
+            "value": "44.74 €",
+            "label": "total spend"
+          }
+        ],
+        "caption": "Meta Ads Manager, Fimus Veleprodaja, messaging campaign, November 2026."
       }
     },
-    "sourceNote": "Results from Meta Ads Manager, October 2026. Figures are per campaign, not the whole ad account.",
+    "sourceNote": "Results from Meta Ads Manager, October and November 2026. Figures are per campaign, not the whole ad account.",
     "industryLabel": "Industry",
     "goalLabel": "Goal"
   },
@@ -747,7 +785,7 @@
         "title": "Meta Ads that bring calls and messages, not likes",
         "short": "Facebook and Instagram campaigns built for calls, messages and leads, with every euro reported.",
         "metaTitle": "Meta Ads: Facebook and Instagram campaigns for calls and leads | Faris Zenunović",
-        "metaDescription": "Facebook and Instagram campaigns for businesses, built for calls, messages and leads. Real results: 343 conversations at 0.11 € and 38 calls at 1.12 € each.",
+        "metaDescription": "Facebook and Instagram campaigns for businesses, built for calls, messages and leads. Real results: 343 conversations at 0.11 € and 118 conversations at 0.52 € each.",
         "lead": "Likes don’t pay the bills. I build Facebook and Instagram campaigns around one goal, a call, a message or a lead, and report what each one cost.",
         "forWho": "Businesses that want inquiries now, not in six months",
         "included": [

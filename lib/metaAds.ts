@@ -31,13 +31,13 @@ export const META_ADS_CLIENTS: MetaAdsClient[] = [
     id: "vorbild",
     name: "Vorbild d.o.o.",
     logo: { src: "/images/clients/vorbild-logo.png", w: 320, h: 243 },
-    shot: { src: "/images/meta-ads/vorbild-meta-ads-pozivi.png", w: 645, h: 334 },
+    shot: { src: "/images/meta-ads/vorbild-meta-ads-poruke-2026-11.png", w: 1213, h: 430 },
   },
   {
     id: "beganovic",
     name: "Ograde Beganović",
     logo: { src: "/images/clients/ograde-beganovic-logo.png", w: 320, h: 276 },
-    shot: null,
+    shot: { src: "/images/meta-ads/ograde-beganovic-meta-ads-pozivi-2026-11.png", w: 1213, h: 430 },
   },
   {
     id: "selmont",
@@ -50,7 +50,7 @@ export const META_ADS_CLIENTS: MetaAdsClient[] = [
     name: "Fimus Veleprodaja",
     logo: { src: "/images/clients/fimus-logo.png", w: 320, h: 320 },
     logoTile: true,
-    shot: null,
+    shot: { src: "/images/meta-ads/fimus-meta-ads-poruke-2026-11.png", w: 1213, h: 430 },
   },
 ];
 

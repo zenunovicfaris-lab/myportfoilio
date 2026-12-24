@@ -542,26 +542,64 @@
         "caption": "Meta Ads Manager, Epoxy 387, kampanja za poruke, oktobar 2026."
       },
       "vorbild": {
-        "goal": "Pozivi",
-        "summary": "Reels kampanja za veleprodaju alu repromaterijala, napravljena da kupci zovu direktno iz oglasa.",
+        "goal": "Poruke",
+        "summary": "Reels kampanja za ograde po cijeloj BiH, napravljena da kupci pišu direktno iz oglasa.",
         "metrics": [
           {
-            "value": "38",
-            "label": "poziva"
+            "value": "118",
+            "label": "započetih razgovora"
           },
           {
-            "value": "1,12 €",
-            "label": "po pozivu"
+            "value": "0,52 €",
+            "label": "po razgovoru"
           },
           {
-            "value": "42,39 €",
+            "value": "61,80 €",
             "label": "ukupno potrošeno"
           }
         ],
-        "caption": "Meta Ads Manager, Vorbild, kampanja za pozive, oktobar 2026."
+        "caption": "Meta Ads Manager, Vorbild, kampanja za poruke, novembar 2026."
+      },
+      "beganovic": {
+        "goal": "Pozivi",
+        "summary": "Kampanja za roletne po cijeloj BiH, napravljena da kupci zovu direktno iz oglasa.",
+        "metrics": [
+          {
+            "value": "21",
+            "label": "poziv"
+          },
+          {
+            "value": "1,51 €",
+            "label": "po pozivu"
+          },
+          {
+            "value": "31,79 €",
+            "label": "ukupno potrošeno"
+          }
+        ],
+        "caption": "Meta Ads Manager, Ograde Beganović, kampanja za pozive, novembar 2026."
+      },
+      "fimus": {
+        "goal": "Poruke",
+        "summary": "Messenger kampanja za veleprodaju torbica i novčanika, napravljena da trgovine pišu za ponudu.",
+        "metrics": [
+          {
+            "value": "65",
+            "label": "započetih razgovora"
+          },
+          {
+            "value": "0,69 €",
+            "label": "po razgovoru"
+          },
+          {
+            "value": "44,74 €",
+            "label": "ukupno potrošeno"
+          }
+        ],
+        "caption": "Meta Ads Manager, Fimus Veleprodaja, kampanja za poruke, novembar 2026."
       }
     },
-    "sourceNote": "Rezultati iz Meta Ads Managera, oktobar 2026. Brojke su po kampanji, ne za cijeli ad account.",
+    "sourceNote": "Rezultati iz Meta Ads Managera, oktobar i novembar 2026. Brojke su po kampanji, ne za cijeli ad account.",
     "industryLabel": "Djelatnost",
     "goalLabel": "Cilj"
   },
@@ -747,7 +785,7 @@
         "title": "Meta Ads koji donose pozive i poruke, a ne lajkove",
         "short": "Facebook i Instagram kampanje za pozive, poruke i upite, sa svakim eurom prikazanim u izvještaju.",
         "metaTitle": "Meta Ads: Facebook i Instagram kampanje za pozive i upite | Faris Zenunović",
-        "metaDescription": "Facebook i Instagram kampanje za firme, napravljene za pozive, poruke i upite. Stvarni rezultati: 343 razgovora po 0,11 € i 38 poziva po 1,12 €.",
+        "metaDescription": "Facebook i Instagram kampanje za firme, napravljene za pozive, poruke i upite. Stvarni rezultati: 343 razgovora po 0,11 € i 118 razgovora po 0,52 €.",
         "lead": "Lajkovi ne plaćaju račune. Pravim Facebook i Instagram kampanje oko jednog cilja, poziva, poruke ili upita, i prikazujem koliko je svaki koštao.",
         "forWho": "Firme koje žele upite sada, a ne za šest mjeseci",
         "included": [

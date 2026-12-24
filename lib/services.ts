@@ -21,7 +21,7 @@ export const SERVICE_CASES: Record<ServiceSlug, string[]> = {
 export const SERVICE_CAMPAIGNS: Record<ServiceSlug, string[]> = {
   seo: [],
   "web-development": [],
-  "meta-ads": ["epoxy387", "vorbild"],
+  "meta-ads": ["epoxy387", "vorbild", "fimus", "beganovic"],
 };
 
 /** The services each case study belongs to, linked from the case study page. */
