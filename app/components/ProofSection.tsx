@@ -4,8 +4,8 @@ import { useLocale, useTranslations } from "next-intl";
 
 /**
  * Showcase: the S-Line Search Console screen across the container, then the
- * kakolako.org screen beside its note. Both are the user's own exports; the
- * captions are the ones the experience timeline carried.
+ * Fudbal365 screen beside its note. Both are the user's own exports; the S-Line
+ * caption is the one the experience timeline carries.
  */
 export default function ProofSection() {
   const t = useTranslations("proof");
@@ -45,18 +45,18 @@ export default function ProofSection() {
           <figure className="plate">
             <div className="plate__frame" data-kind="product">
               <Image
-                src="/images/kakolako-gsc.jpg"
-                alt={captions[1] ?? ""}
-                width={1099}
-                height={542}
+                src="/images/fudbal365-gsc-2026-12.png"
+                alt={t("second")}
+                width={1568}
+                height={556}
                 quality={90}
                 sizes="(min-width: 1440px) 864px, 100vw"
               />
             </div>
           </figure>
           <div className="proof__note">
-            <p>{captions[1]}</p>
-            <Link href={`/${locale}/projekti/kakolako`} className="link">
+            <p>{t("second")}</p>
+            <Link href={`/${locale}/projekti/fudbal365`} className="link">
               {tp("caseStudy")}
             </Link>
           </div>
