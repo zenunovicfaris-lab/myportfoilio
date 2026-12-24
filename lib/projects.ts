@@ -79,6 +79,18 @@ export const PROJECTS: Project[] = [
     link: null, newTab: false, nofollow: false,
   },
   {
+    id: 11, slug: null,
+    image: { src: "/images/sheet-drawer-printables-website.png", w: 1512, h: 945 },
+    gsc: null,
+    link: "https://sheetdrawer.com/", newTab: true, nofollow: false,
+  },
+  {
+    id: 12, slug: null,
+    image: { src: "/images/layersheet-3d-print-tools-website.png", w: 1512, h: 945 },
+    gsc: null,
+    link: "https://layersheet.com/", newTab: true, nofollow: false,
+  },
+  {
     id: 8, slug: "kakolako",
     image: { src: "/images/kakolako-gsc.jpg", w: 1099, h: 542 },
     gsc:   { src: "/images/kakolako-gsc.jpg", w: 1099, h: 542 },

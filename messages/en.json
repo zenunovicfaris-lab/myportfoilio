@@ -167,6 +167,25 @@
         ]
       },
       {
+        "title": "Printables Website – Sheet Drawer",
+        "description": "My own site of free printables in English: calendars, planners, math, writing, paper, games and maps. Over 270 pages; the PDF is built in the browser, and dates and names can be typed in before printing. Lighthouse 99–100 for performance.",
+        "tags": [
+          "Next.js",
+          "Programmatic SEO",
+          "Content SEO",
+          "Performance"
+        ]
+      },
+      {
+        "title": "3D Printing Tools – LayerSheet",
+        "description": "My own site of 3D printing tools that run in the browser: seven converters (3MF, OBJ, image, SVG and GLB to STL and back), an STL viewer with a section cut, a print cost calculator, filament temperatures and 19 printers from the makers' own data. Files never leave the browser.",
+        "tags": [
+          "Web Tools",
+          "3D in the Browser",
+          "SEO"
+        ]
+      },
+      {
         "title": "Startup SEO – kakolako.org",
         "description": "Built SEO landing pages and optimized site structure to improve keyword rankings and organic traffic for a startup project.",
         "tags": [

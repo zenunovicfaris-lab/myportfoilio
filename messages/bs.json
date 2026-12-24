@@ -167,6 +167,25 @@
         ]
       },
       {
+        "title": "Sajt sa listovima za štampu – Sheet Drawer",
+        "description": "Moj sajt na engleskom sa besplatnim listovima za štampu: kalendari, planeri, matematika, pisanje, papir, igre i mape. Preko 270 stranica, PDF se pravi u pregledniku, a datumi i imena se upisuju prije štampe. Lighthouse 99–100 za brzinu.",
+        "tags": [
+          "Next.js",
+          "Programatski SEO",
+          "Content SEO",
+          "Brzina"
+        ]
+      },
+      {
+        "title": "Alati za 3D printanje – LayerSheet",
+        "description": "Moj sajt sa alatima za 3D printanje koji rade u pregledniku: sedam konvertera (3MF, OBJ, slika, SVG i GLB u STL i nazad), STL preglednik sa presjekom, kalkulator cijene printa, temperature filamenata i 19 printera po podacima proizvođača. Fajl se nikad ne šalje na server.",
+        "tags": [
+          "Web alati",
+          "3D u pregledniku",
+          "SEO"
+        ]
+      },
+      {
         "title": "Startup SEO – kakolako.org",
         "description": "Izrađene SEO landing stranice i optimizirana struktura sajta za poboljšanje rangiranja i organskog prometa.",
         "tags": [
