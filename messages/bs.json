@@ -25,7 +25,7 @@
     "bgHeading": "Pozadina i put",
     "bgP1": "Put je počeo 2022. godine samoukom edukacijom: tehnički auditi, on-page optimizacija, istraživanje ključnih riječi i content strategija, primijenjeno na vlastitim test sajtovima. Iz tog perioda ostao je strukturiran radni tok za kompetitivnu analizu i SERP evaluaciju koji i danas stoji iza svakog projekta.",
     "bgP2": "Od 2022. radi kao freelance SEO specijalist za klijente iz različitih industrija, gradeći sajtove od nule u Next.js, Reactu i TypeScriptu, te u WordPressu za jednostavnije zahtjeve. Paralelno je vodio SEO za portfolio affiliate sajtova u kripto, fintech i reguliranom finansijskom sektoru preko Finixija, a zatim producirao i optimizirao long-form sadržaj za ClickOut Mediju u kripto i igaming nišama.",
-    "bgP3": "Godine 2026. suosnovao je ZT Mediju, web i SEO agenciju koja radi s biznisima u automobilskoj, proizvodnoj i maloprodajnoj industriji. Diplomirao je marketinške komunikacije na IPI Akademiji 2026. godine.",
+    "bgP3": "Godine 2026. suosnovao je ZT Mediju, web i SEO agenciju koja radi s biznisima u automobilskoj, proizvodnoj i maloprodajnoj industriji. Diplomirao je tržišne komunikacije na IPI Akademiji u decembru 2026. godine.",
     "resultsHeading": "Rezultati",
     "resultsIntro": "Nekoliko mjerljivih ishoda iz posljednjih godina.",
     "result1": "eko-box.hr rangiran na prosječnu Google poziciju 2, uz 2.340 klikova i 34.600 impresija, bez plaćenih linkova.",
@@ -34,7 +34,7 @@
     "result4": "99bitcoins.com: SEO rad na sadržaju sajta sa domain authority scoreom 51 i preko 76.000 mjesečnih organskih posjeta.",
     "expertiseHeading": "Područja rada",
     "eduHeading": "Obrazovanje",
-    "edu1": "Bachelor marketinških komunikacija, IPI Akademija, diplomirao 2026.",
+    "edu1": "Bachelor tržišnih komunikacija, IPI Akademija, diplomirao u decembru 2026.",
     "edu2": "IT Gimnazija, srednja škola, 2019-2023.",
     "orgHeading": "ZT Media",
     "orgP": "ZT Media je digitalna agencija za izradu web stranica i SEO, suosnovana 2026. godine, koja radi s biznisima iz različitih industrija. Unutar agencije Faris Zenunović vodi SEO strategiju i kompletne izrade sajtova za klijente.",
@@ -269,9 +269,9 @@
     "languagesLabel": "Jezici",
     "items": [
       {
-        "degree": "Bachelor marketinških komunikacija",
+        "degree": "Bachelor tržišnih komunikacija",
         "institution": "IPI Akademija (Internacionalna poslovno-informaciona akademija)",
-        "period": "Diplomirao 2026."
+        "period": "Diplomirao 12/2026"
       },
       {
         "degree": "IT Gimnazija",

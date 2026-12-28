@@ -137,8 +137,8 @@ export default async function OMeniPage({ params }: Props) {
         "@type": "EducationalOccupationalCredential",
         credentialCategory: "degree",
         educationalLevel: "Bachelor",
-        name: isBS ? "Bachelor marketinških komunikacija" : "Bachelor of Marketing Communications",
-        dateCreated: "2026",
+        name: isBS ? "Bachelor tržišnih komunikacija" : "Bachelor of Marketing Communications",
+        dateCreated: "2026-12-28",
         recognizedBy: { "@type": "CollegeOrUniversity", name: "IPI Akademija", url: "https://ipi-akademija.ba" },
       },
       knowsLanguage: [
